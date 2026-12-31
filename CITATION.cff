@@ -5,7 +5,7 @@ title: "IGC-Score: Headset-Free Evaluation of Interocular Geometric Consistency 
 version: 1.0.1
 date-released: 2026-12-31
 license: MIT
-repository-code: "[GitHub URL]"
+repository-code: "https://github.com/SPSS46/igc-score"
 identifiers:
   - type: doi
     value: "[Zenodo DOI]"

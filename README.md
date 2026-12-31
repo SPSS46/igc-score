@@ -7,7 +7,7 @@ This folder is the complete, self-contained reproducibility package of the paper
 and the loss, all 849 per-unit JSONL results, every analysis/figure script, the rendered
 figures and the generated reports.
 
-Release v1.0.1 — source: [GitHub URL], archived at [Zenodo DOI].
+Release v1.0.1 — source: https://github.com/SPSS46/igc-score, archived at [Zenodo DOI].
 
 ## Layout
 
@@ -92,14 +92,14 @@ Please cite the archived release (Zenodo) and the paper:
                   for 3D Gaussian Splatting},
   author       = {Sun, Qicheng and Zhang, Huairui and Ji, Yuetong and Zhang, Bo},
   year         = {2026},
-  version      = {1.0.0},
+  version      = {1.0.1},
   howpublished = {Zenodo},
   doi          = {[Zenodo DOI]}
 }
 ```
 
 `CITATION.cff` (GitHub's "Cite this repository") and `.zenodo.json` (the Zenodo deposit
-metadata) carry the same fields; the Zenodo DOI is minted when the GitHub release `v1.0.0` is
+metadata) carry the same fields; the Zenodo DOI is minted when the GitHub release `v1.0.1` is
 created.
 
 ## Reproducing the numbers

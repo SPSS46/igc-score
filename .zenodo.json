@@ -34,7 +34,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "[GitHub URL]",
+      "identifier": "https://github.com/SPSS46/igc-score",
       "relation": "isSupplementTo",
       "scheme": "url"
     }
