@@ -7,14 +7,14 @@ This folder is the complete, self-contained reproducibility package of the paper
 and the loss, all 849 per-unit JSONL results, every analysis/figure script, the rendered
 figures and the generated reports.
 
-Release v1.0.0 — source: [GitHub URL], archived at [Zenodo DOI].
+Release v1.0.1 — source: [GitHub URL], archived at [Zenodo DOI].
 
 ## Layout
 
 | Path | Contents |
 |---|---|
 | `igc_metrics.py`, `igc_loss.py`, `selfcheck.py` | metric, differentiable loss, sanity check |
-| `results/jsonl/` | 849 per-unit JSONL records (16 suites; the 17th file, `real_prune_suite_excluded_horns.jsonl`, holds the excluded `horns` scene and is **not** part of the 849) |
+| `results/jsonl/` | 849 per-unit JSONL records (16 suites; the 17th file, `real_prune_suite_excluded_horns.jsonl`, holds the excluded `horns` scene and is **not** part of the 849); `2dgs_baseline.jsonl` adds the 4-scene official-2DGS cross-representation check of paper Sec. 6.5 (Table 9, also **not** part of the 849) |
 | `scripts/` | benchmark generator, evaluation, statistics, figure/table scripts |
 | `figures/` | the five paper figures (300 dpi PNG) and the graphical abstract (`graphical_abstract.png` 2656x1062, `_1x.png` 1328x531, `.pdf`) |
 | `reports/` | generated tables/reports (Markdown + JSON) |
@@ -117,6 +117,25 @@ created.
   which are not part of this package; under a plain clone they expect those directories next to
   the package. All machine paths are read from environment variables (`IGC_ROOT`, `IGC_SRC`,
   `IGC_PAIRS`, `IGC_RUNS`, `IGC_DATA`), see the header of each script.
+
+## Cross-representation check: official 2DGS baseline
+
+Paper Sec. 6.5 / Table 9 pairs the official 3DGS baseline with the official 2DGS implementation
+(`hbb1/2d-gaussian-splatting`, default settings) on `garden`, `room`, `truck`, `playroom`: same COLMAP poses,
+image folders and resolutions, same 7000-step budget (densify until 3000, seed 0), same evaluation protocol
+(PSNR/SSIM/LPIPS on the test split; IGC-Score with `StereoConfig(weights=(0.7, 0.3, 0.0))`, baseline `b` from the
+same median-depth rule applied to each model's own depths; 2DGS depth = `surf_depth` with `depth_ratio = 0`).
+
+| Scene | PSNR 3DGS -> 2DGS | IGC 3DGS -> 2DGS | IGC change | E_depth 3DGS -> 2DGS | E_occ 3DGS -> 2DGS |
+|---|---:|---|---:|---|---|
+| `garden` | 25.60 -> 25.23 | 0.1853 -> 0.2055 | +10.9% | 0.0206 -> 0.0124 | 0.1368 -> 0.1111 |
+| `playroom` | 29.63 -> 29.57 | 0.1699 -> 0.2120 | +24.8% | 0.0138 -> 0.0111 | 0.1205 -> 0.1488 |
+| `room` | 31.08 -> 31.00 | 0.1709 -> 0.1910 | +11.8% | 0.0095 -> 0.0086 | 0.1366 -> 0.1309 |
+| `truck` | 24.20 -> 24.06 | 0.2472 -> 0.5200 | +110.3% | 0.0374 -> 0.0792 | 0.1972 -> 0.1631 |
+
+Per-scene records: `results/jsonl/2dgs_baseline.jsonl`; full report and the `truck` diagnostics:
+`reports/2DGS_baseline_report.md`; evaluation entry point: `scripts/eval_2dgs_official.py`
+(`--repo /path/to/2d-gaussian-splatting` with its two CUDA extensions built).
 
 ## Graphical abstract
 
