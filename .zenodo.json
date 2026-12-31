@@ -15,12 +15,28 @@
     "image quality assessment"
   ],
   "creators": [
-    {"name": "[Family], [Given]", "affiliation": "[Institution], [City], [Country]", "orcid": "0000-0000-0000-0000"},
-    {"name": "[Family], [Given]", "affiliation": "[Institution], [City], [Country]", "orcid": "0000-0000-0000-0000"},
-    {"name": "[Family], [Given]", "affiliation": "[Institution], [City], [Country]", "orcid": "0000-0000-0000-0000"},
-    {"name": "[Family], [Given]", "affiliation": "[Institution], [City], [Country]", "orcid": "0000-0000-0000-0000"}
+    {
+      "name": "Sun, Qicheng",
+      "affiliation": "Communication University of China, Nanjing, Nanjing, China"
+    },
+    {
+      "name": "Zhang, Huairui",
+      "affiliation": "Communication University of China, Nanjing, Nanjing, China"
+    },
+    {
+      "name": "Ji, Yuetong",
+      "affiliation": "Communication University of China, Nanjing, Nanjing, China"
+    },
+    {
+      "name": "Zhang, Bo",
+      "affiliation": "Communication University of China, Nanjing, Nanjing, China"
+    }
   ],
   "related_identifiers": [
-    {"identifier": "[GitHub URL]", "relation": "isSupplementTo", "scheme": "url"}
+    {
+      "identifier": "[GitHub URL]",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ]
 }

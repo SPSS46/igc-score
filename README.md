@@ -90,7 +90,7 @@ Please cite the archived release (Zenodo) and the paper:
 @misc{igcscore2026,
   title        = {IGC-Score: Headset-Free Evaluation of Interocular Geometric Consistency
                   for 3D Gaussian Splatting},
-  author       = {[Family, Given] and [Family, Given] and [Family, Given] and [Family, Given]},
+  author       = {Sun, Qicheng and Zhang, Huairui and Ji, Yuetong and Zhang, Bo},
   year         = {2026},
   version      = {1.0.0},
   howpublished = {Zenodo},
