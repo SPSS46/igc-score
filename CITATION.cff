@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use IGC-Score, please cite the archived release and the accompanying paper."
+type: software
+title: "IGC-Score: Headset-Free Evaluation of Interocular Geometric Consistency for 3D Gaussian Splatting"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+repository-code: "[GitHub URL]"
+identifiers:
+  - type: doi
+    value: "[Zenodo DOI]"
+    description: "Archived release (Zenodo)"
+keywords:
+  - 3D Gaussian Splatting
+  - stereoscopic quality assessment
+  - interocular consistency
+  - geometric consistency auditing
+  - 3DGS
+authors:
+  - family-names: "[Family]"
+    given-names: "[Given]"
+    affiliation: "[Institution], [City], [Country]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "[Family]"
+    given-names: "[Given]"
+    affiliation: "[Institution], [City], [Country]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "[Family]"
+    given-names: "[Given]"
+    affiliation: "[Institution], [City], [Country]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "[Family]"
+    given-names: "[Given]"
+    affiliation: "[Institution], [City], [Country]"
+    orcid: "https://orcid.org/0000-0000-0000-0000"

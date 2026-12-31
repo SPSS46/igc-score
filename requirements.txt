@@ -1,0 +1,3 @@
+numpy>=1.24
+# optional, only for the differentiable loss (igc_loss.py)
+# torch>=2.0

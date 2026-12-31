@@ -1,0 +1,64 @@
+{
+ "exp_dir": "runs/lossform3_suite",
+ "n_rows": 4,
+ "experiments": {
+  "E1_multi_geometry": {},
+  "E2_lambda_sweep": {},
+  "E2_density_control": {
+   "density_on_igc_gs": {
+    "n": 0,
+    "igc": null,
+    "psnr": null,
+    "floater": null,
+    "n_gauss": null,
+    "n_split": null,
+    "n_prune": null
+   },
+   "no_density_lambda035": {
+    "n": 0,
+    "igc": null,
+    "psnr": null,
+    "floater": null
+   }
+  },
+  "E3_external_validity_proxy": {},
+  "E5_robustness": {},
+  "E6_overhead": {},
+  "OTHER": {
+   "v8c_lossform": {
+    "checker_f55_nogeom": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.15334419635170132,
+      "psnr": 22.03057694183232,
+      "floater": 0.058243815104166666,
+      "E_disp": 0.0075169246335104415,
+      "E_occ": 0.10912252899008568,
+      "peak_mem_mb": 2672.85,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "room_f55_nogeom": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.15854988916403934,
+      "psnr": 22.656865401664792,
+      "floater": 0.053857421875000006,
+      "E_disp": 0.007942016891582897,
+      "E_occ": 0.09896860177806954,
+      "peak_mem_mb": 2672.85,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    }
+   }
+  }
+ }
+}

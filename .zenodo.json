@@ -1,0 +1,26 @@
+{
+  "title": "IGC-Score: Headset-Free Evaluation of Interocular Geometric Consistency for 3D Gaussian Splatting (reproducibility package)",
+  "description": "Reproducibility package of IGC-Score: a headset-free, training-free metric for the interocular geometric consistency of a trained 3D Gaussian Splatting model, and IGC-Loss, a differentiable version used as a training regularizer. Contains the metric and the loss (NumPy / PyTorch), the 849 per-unit JSONL records of the benchmark, the analysis, statistics and figure scripts, the generated reports, and the five paper figures plus the graphical abstract (version 1.0.0).",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "keywords": [
+    "3D Gaussian Splatting",
+    "stereoscopic quality assessment",
+    "interocular consistency",
+    "geometric consistency auditing",
+    "3DGS",
+    "image quality assessment"
+  ],
+  "creators": [
+    {"name": "[Family], [Given]", "affiliation": "[Institution], [City], [Country]", "orcid": "0000-0000-0000-0000"},
+    {"name": "[Family], [Given]", "affiliation": "[Institution], [City], [Country]", "orcid": "0000-0000-0000-0000"},
+    {"name": "[Family], [Given]", "affiliation": "[Institution], [City], [Country]", "orcid": "0000-0000-0000-0000"},
+    {"name": "[Family], [Given]", "affiliation": "[Institution], [City], [Country]", "orcid": "0000-0000-0000-0000"}
+  ],
+  "related_identifiers": [
+    {"identifier": "[GitHub URL]", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

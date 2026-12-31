@@ -1,0 +1,21 @@
+# IGC-GS default configuration (RTX 5060 Laptop 8GB)
+scene: room
+dataset: mipnerf360
+method: igc_gs                 # 3dgs | igc_gs
+res: [960, 540]
+iters: 30000
+seed: 42
+device: cuda
+baseline: 0.065                # virtual stereo baseline in meters (adult IPD)
+fx: 480.0                      # focal length in pixels at 960x540
+stereo_k: 5                    # sample one virtual stereo pair every K iterations
+lambda_igc: 0.1
+weights_igc: [0.4, 0.3, 0.3]   # E_disp, E_occ, E_reproj
+igc_start_iter: 3000           # warm-up mono-only iterations
+density_every: 100
+igc_split_thr: 0.04
+prune_igc_thr: 0.06
+max_splits_per_iter: 2000
+log_every: 100
+# HFS-Bench holdout: contiguous spatial sector (Mind the Gap 2026-07 protocol)
+holdout_protocol: spatial_sector

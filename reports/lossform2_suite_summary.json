@@ -1,0 +1,96 @@
+{
+ "exp_dir": "runs/lossform2_suite",
+ "n_rows": 8,
+ "experiments": {
+  "E1_multi_geometry": {},
+  "E2_lambda_sweep": {},
+  "E2_density_control": {
+   "density_on_igc_gs": {
+    "n": 0,
+    "igc": null,
+    "psnr": null,
+    "floater": null,
+    "n_gauss": null,
+    "n_split": null,
+    "n_prune": null
+   },
+   "no_density_lambda035": {
+    "n": 0,
+    "igc": null,
+    "psnr": null,
+    "floater": null
+   }
+  },
+  "E3_external_validity_proxy": {},
+  "E5_robustness": {},
+  "E6_overhead": {},
+  "OTHER": {
+   "v8b_lossform": {
+    "checker_f55_focus90n": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.02321354799097582,
+      "psnr": 21.108538023168826,
+      "floater": 0.0011555989583333333,
+      "E_disp": 0.0006838288135999315,
+      "E_occ": 0.013189130400152162,
+      "peak_mem_mb": 2680.82,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "checker_f55_focus98n": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.0850788512136461,
+      "psnr": 22.20844503211262,
+      "floater": 0.014860026041666667,
+      "E_disp": 0.0026390786323280974,
+      "E_occ": 0.04910304509291337,
+      "peak_mem_mb": 2680.82,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "room_f55_focus90n": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.04665477736825209,
+      "psnr": 20.351999580697708,
+      "floater": 0.005135091145833333,
+      "E_disp": 0.002088526523790958,
+      "E_occ": 0.026467325393673843,
+      "peak_mem_mb": 2680.82,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "room_f55_focus98n": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.14515327219336122,
+      "psnr": 18.5863738409462,
+      "floater": 0.050797526041666666,
+      "E_disp": 0.0076894282508341615,
+      "E_occ": 0.0977700758750788,
+      "peak_mem_mb": 2680.82,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    }
+   }
+  }
+ }
+}

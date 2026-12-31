@@ -1,0 +1,11 @@
+[
+ {
+  "comparison": "igc_gs vs 3dgs",
+  "n": 4,
+  "mean_diff": 0.06295933643014294,
+  "median_diff": 0.05269898004180089,
+  "statistic": 0.0,
+  "p": 0.125,
+  "significant_at_alpha": false
+ }
+]

@@ -1,0 +1,135 @@
+# IGC-Score — Interocular Geometric Consistency for 3D Gaussian Splatting
+
+Headset-free, training-free measurement of cross-eye geometric consistency in a trained
+3DGS model, plus a differentiable version usable as a training regularizer.
+
+This folder is the complete, self-contained reproducibility package of the paper: the metric
+and the loss, all 849 per-unit JSONL results, every analysis/figure script, the rendered
+figures and the generated reports.
+
+Release v1.0.0 — source: [GitHub URL], archived at [Zenodo DOI].
+
+## Layout
+
+| Path | Contents |
+|---|---|
+| `igc_metrics.py`, `igc_loss.py`, `selfcheck.py` | metric, differentiable loss, sanity check |
+| `results/jsonl/` | 849 per-unit JSONL records (16 suites; the 17th file, `real_prune_suite_excluded_horns.jsonl`, holds the excluded `horns` scene and is **not** part of the 849) |
+| `scripts/` | benchmark generator, evaluation, statistics, figure/table scripts |
+| `figures/` | the five paper figures (300 dpi PNG) and the graphical abstract (`graphical_abstract.png` 2656x1062, `_1x.png` 1328x531, `.pdf`) |
+| `reports/` | generated tables/reports (Markdown + JSON) |
+| `train/` | end-to-end IGC-GS training entry points, config and recipe (`train/README.md`) |
+
+## What it computes
+
+Given a trained 3DGS model, render a calibrated parallel stereo pair (left/right eyes separated
+by baseline `b`, same focal length `fx`) together with per-pixel depth `Z_L, Z_R`, then
+
+    IGC  = 0.3 * mean(H) + 0.7 * top2%(H)
+    H    = 0.7 * E_depth + 0.3 * E_occ
+
+* `E_depth` (`E_disp`) — symmetric disparity–depth loop-closure residual: warp `Z_R` into the left
+  view by `d = fx*b/Z_L` and back, compare in relative depth in both directions.
+* `E_occ` — occlusion-boundary term: gradient-magnitude mismatch of the luminance edge maps at
+  depth boundaries, normalized by the 95th percentile edge magnitude.
+
+The code still computes the legacy cross-eye reprojection residual `E_reproj` (weights
+`(0.4, 0.3, 0.3)` in `StereoConfig`), but under the parallel-axis stereo convention of
+head-mounted displays it is algebraically identical to `E_disp` (Proposition 1, Sec. 3.4 of the
+paper): `max |E_disp - E_reproj| = 0` over all 849 released units. The score is therefore a
+two-component score, `H = 0.7 * E_depth + 0.3 * E_occ`; `E_reproj` is returned only as a
+numerical consistency check and is not part of the metric.
+
+Lower is better; `0` means perfectly consistent across eyes. A companion **floater rate** is the
+fraction of pixels with `H > 0.05`.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `igc_metrics.py` | NumPy reference implementation (`igc_score`, `floater_rate`, `StereoConfig`) |
+| `igc_loss.py`   | PyTorch differentiable `igc_loss` / `total_loss` for training |
+| `selfcheck.py`  | Synthetic sanity check: consistent pair vs. injected geometric error |
+| `requirements.txt` | `numpy` for the metric; `torch` for the loss |
+
+## Quick start
+
+```bash
+python selfcheck.py
+```
+
+```python
+import numpy as np, igc_metrics
+
+cfg = igc_metrics.StereoConfig(baseline=0.065, fx=480.0)   # meters, pixels
+res = igc_metrics.igc_score(rgb_l, rgb_r, z_l, z_r, cfg)    # HxWx3 in [0,1], HxW positive depth
+print(res["igc_score"], res["E_disp"], res["E_occ"], res["E_reproj"])
+```
+
+How to obtain `rgb_l, rgb_r, z_l, z_r` from a trained model: render the same test camera twice
+with a horizontal translation of `b` (parallel axis, no toe-in) and invert the rasterizer's
+inverse depth (Sec. 3.5 of the paper). Any 3DGS implementation that exposes per-pixel depth can
+supply the four arrays; the paper's numbers were produced with the official 3DGS rasterizer in
+`--eval` mode, one stereo pair per test view at 640 px width.
+
+## Protocol notes (important for comparability)
+
+* The **absolute** score depends on the virtual baseline (`b` up to ~35% across 55–75 mm); fix
+  one convention and report it. The paper uses per-scene baselines chosen so that median
+  disparity is ~8 px at 640 px width, and reports `baseline_world` alongside every number.
+* IGC-Score is a *geometric* signal: photometric degradations (noise, JPEG, quantization) leave
+  it nearly unchanged by construction (that is a feature, and also its main limitation).
+* It is not a general perceptual quality predictor: on the 3DGS-QA library (224 models, 60
+  subjects) its rank correlation with MOS is ≈ −0.06.
+
+## Citing this package
+
+Please cite the archived release (Zenodo) and the paper:
+
+```bibtex
+@misc{igcscore2026,
+  title        = {IGC-Score: Headset-Free Evaluation of Interocular Geometric Consistency
+                  for 3D Gaussian Splatting},
+  author       = {[Family, Given] and [Family, Given] and [Family, Given] and [Family, Given]},
+  year         = {2026},
+  version      = {1.0.0},
+  howpublished = {Zenodo},
+  doi          = {[Zenodo DOI]}
+}
+```
+
+`CITATION.cff` (GitHub's "Cite this repository") and `.zenodo.json` (the Zenodo deposit
+metadata) carry the same fields; the Zenodo DOI is minted when the GitHub release `v1.0.0` is
+created.
+
+## Reproducing the numbers
+
+* `python selfcheck.py` — synthetic sanity check of the metric and the loss (consistent pair vs.
+  injected geometric error).
+* Statistics reported in Sections 6.2, 6.5-6.7 and in the appendices are recomputed from the
+  released per-unit records alone (`results/jsonl/`): `scripts/stats_significance.py`,
+  `scripts/report_real.py`, `scripts/report_suite.py`, `scripts/report_lossform.py`,
+  `scripts/report_v10.py`, `scripts/report_gap.py`, `scripts/report_lambda.py`,
+  `scripts/igc_components.py`, `scripts/overhead_table.py`, `scripts/stratified_analysis.py`,
+  `scripts/audit_completeness.py`, `scripts/make_pareto.py`.
+* The scripts that rebuild the figures and the two "extra" tables additionally read the raw
+  directory trees produced by the benchmark generator / training (`runs/`, `runs_3dgs/pairs/`),
+  which are not part of this package; under a plain clone they expect those directories next to
+  the package. All machine paths are read from environment variables (`IGC_ROOT`, `IGC_SRC`,
+  `IGC_PAIRS`, `IGC_RUNS`, `IGC_DATA`), see the header of each script.
+
+## Graphical abstract
+
+`scripts/make_graphical_abstract.py` draws the submission graphical abstract (separate upload,
+not part of the manuscript body): left-eye RGB + depth -> disparity `d = f b / Z_L` -> right-eye
+reprojection (left view warped by `d`) -> residual heat map `H(u)` -> IGC-Score, all from one real
+unit (`garden`, baseline 3DGS, seed 0, view 0; the card shows its score, 0.197). It is 13.28 x 5.31 cm
+at 508 dpi (2656 x 1062 px; the exact-minimum 1328 x 531 px copy is `_1x.png`), uses Arial only and
+asserts every text object is >= 8 pt; depth, disparity and residual use luminance-ordered,
+colour-vision-deficiency-safe colormaps (`cividis_r`, `plasma`, `magma`), and no meaning is carried
+by red/green alone.
+
+## License
+
+`igc_metrics.py`, `igc_loss.py`, `selfcheck.py` are released under the MIT License (see `LICENSE`).
+They are independent reimplementations and do not include code from the official 3DGS rasterizer.

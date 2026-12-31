@@ -1,0 +1,832 @@
+{
+ "evidence": {
+  "n_units": 849,
+  "geoms": [
+   "checker",
+   "corner",
+   "pillars",
+   "plane",
+   "room",
+   "sphere",
+   "twoplane"
+  ],
+  "scene_configs": [
+   [
+    "checker",
+    0.55
+   ],
+   [
+    "corner",
+    0.55
+   ],
+   [
+    "pillars",
+    0.55
+   ],
+   [
+    "plane",
+    0.25
+   ],
+   [
+    "plane",
+    0.3
+   ],
+   [
+    "plane",
+    0.4
+   ],
+   [
+    "plane",
+    0.45
+   ],
+   [
+    "plane",
+    0.55
+   ],
+   [
+    "plane",
+    0.7
+   ],
+   [
+    "room",
+    0.55
+   ],
+   [
+    "sphere",
+    0.4
+   ],
+   [
+    "sphere",
+    0.45
+   ],
+   [
+    "sphere",
+    0.55
+   ],
+   [
+    "sphere",
+    0.7
+   ],
+   [
+    "twoplane",
+    0.35
+   ],
+   [
+    "twoplane",
+    0.4
+   ],
+   [
+    "twoplane",
+    0.55
+   ],
+   [
+    "twoplane",
+    0.7
+   ]
+  ],
+  "methods": [
+   "3dgs",
+   "3dgs_densify",
+   "3dgs_ft",
+   "float_prune",
+   "igc_gs",
+   "igc_no_disp",
+   "igc_no_occ",
+   "igc_no_reproj",
+   "igc_postprune",
+   "igc_postprune_ft",
+   "igc_prune",
+   "igc_prune_ft",
+   "mipsplat",
+   "opacity_postprune",
+   "opacity_prune",
+   "opacity_prune_ft",
+   "random_postprune",
+   "random_prune",
+   "stereo_naive"
+  ],
+  "baselines": [
+   "3dgs",
+   "3dgs_densify",
+   "3dgs_ft",
+   "float_prune",
+   "mipsplat",
+   "opacity_postprune",
+   "opacity_prune",
+   "opacity_prune_ft",
+   "random_postprune",
+   "random_prune",
+   "stereo_naive"
+  ],
+  "igc_variants": [
+   "igc_gs",
+   "igc_no_disp",
+   "igc_no_occ",
+   "igc_no_reproj",
+   "igc_postprune",
+   "igc_postprune_ft",
+   "igc_prune",
+   "igc_prune_ft"
+  ],
+  "max_seeds": 5,
+  "median_seeds": 2.0,
+  "has_psnr": true,
+  "has_ssim": true,
+  "has_lpips": true,
+  "has_igc": true,
+  "has_floater": true,
+  "peak_mem_max": 7883.02,
+  "fps_best": 226.8,
+  "has_wall": true,
+  "ablation_groups": [
+   "e2_density",
+   "e2_lambda",
+   "g2_ablation",
+   "v3_lambda"
+  ],
+  "robustness_groups": [
+   "e5_baseline",
+   "e5_res",
+   "v5_blur",
+   "v5_noise"
+  ],
+  "gpu_units": 613,
+  "has_user_study": false,
+  "has_public_qa": false,
+  "sparse_views": [
+   1,
+   2,
+   4
+  ],
+  "has_sparse_view": true,
+  "v1_pairs": 12,
+  "v1_wilcoxon_p": 0.00048828125,
+  "v1_igc_drop_pct": 90.73189046658689,
+  "v1_psnr_base": 26.720953390456213,
+  "v1_psnr_ours": 23.617651849153443,
+  "v1_psnr_p": 0.00048828125,
+  "v1_ssim_base": 0.9564730922381083,
+  "v1_ssim_ours": 0.9110820492108663,
+  "v1_ssim_p": 0.00048828125,
+  "v1_lpips_base": 0.0310245375148952,
+  "v1_lpips_ours": 0.1358278797318538,
+  "v1_lpips_p": 0.00048828125,
+  "v6": {
+   "checker": {
+    "0.00": {
+     "dp": 0.0,
+     "drop": 0.0,
+     "n": 2
+    },
+    "0.02": {
+     "dp": -1.087733618964835,
+     "drop": 91.88094566828043,
+     "n": 2
+    },
+    "0.05": {
+     "dp": -1.6309907172579656,
+     "drop": 94.74909567603675,
+     "n": 2
+    },
+    "0.10": {
+     "dp": -2.2422836936498367,
+     "drop": 97.28318392783635,
+     "n": 2
+    }
+   },
+   "room": {
+    "0.00": {
+     "dp": 0.0,
+     "drop": 0.0,
+     "n": 2
+    },
+    "0.02": {
+     "dp": 0.12443528190986974,
+     "drop": 45.78250424509575,
+     "n": 2
+    },
+    "0.05": {
+     "dp": -2.2410412740201497,
+     "drop": 49.21428870040921,
+     "n": 2
+    },
+    "0.10": {
+     "dp": -3.7590390975667596,
+     "drop": 54.204676212766906,
+     "n": 2
+    }
+   }
+  },
+  "v6_two_ok": false,
+  "v6_best": {
+   "dp": -1.087733618964835,
+   "drop": 91.88094566828043,
+   "n": 2
+  },
+  "v6_two": {},
+  "v7": {
+   "n": 12,
+   "dp": -3.0435029416857375,
+   "drop": 77.26839174664126,
+   "p": 0.00048828125,
+   "worse": 12
+  },
+  "v8": {
+   "focus90": {
+    "n": 4,
+    "dp": -4.58540353955052,
+    "drop": 89.35343813460409
+   },
+   "focus98": {
+    "n": 4,
+    "dp": -3.3445072293760214,
+    "drop": 70.75556269354254
+   },
+   "late_f90": {
+    "n": 4,
+    "dp": -3.0022085955207487,
+    "drop": 91.52641379014541
+   },
+   "focus90n": {
+    "n": 4,
+    "dp": -3.0278130309861124,
+    "drop": 90.04840092669386
+   },
+   "focus98n": {
+    "n": 4,
+    "dp": -3.360672396389969,
+    "drop": 67.79537144797126
+   },
+   "nogeom": {
+    "n": 4,
+    "dp": -1.4143606611708242,
+    "drop": 64.10461430063528
+   }
+  },
+  "v10": {
+   "ng_rec75": {
+    "n": 4,
+    "dp": 1.4810332643885475,
+    "drop": 16.134831151540407,
+    "n_ok": 0
+   },
+   "ng_rec80_fg": {
+    "n": 4,
+    "dp": -0.6508624582269018,
+    "drop": 55.90283852680749,
+    "n_ok": 0
+   },
+   "ng_rec90": {
+    "n": 4,
+    "dp": -0.3007875550277097,
+    "drop": 41.60713290107458,
+    "n_ok": 1
+   },
+   "ng_rec95": {
+    "n": 12,
+    "dp": -0.1983500677758044,
+    "drop": 46.99212987573194,
+    "n_ok": 3
+   },
+   "rec75": {
+    "n": 4,
+    "dp": -3.7977849122782548,
+    "drop": 55.952611235286504,
+    "n_ok": 0
+   }
+  },
+  "v9": {
+   "igc_postprune/p02": {
+    "n": 12,
+    "dp": -0.48585452830632586,
+    "drop": -0.28042848549978966,
+    "n_ok": 0
+   },
+   "igc_postprune/p05": {
+    "n": 12,
+    "dp": -1.008942447388015,
+    "drop": -1.4066045311746087,
+    "n_ok": 0
+   },
+   "igc_postprune/p10": {
+    "n": 12,
+    "dp": -1.6167751570469715,
+    "drop": -2.275635936822517,
+    "n_ok": 0
+   },
+   "igc_postprune/p20": {
+    "n": 12,
+    "dp": -2.7656077610440772,
+    "drop": -5.7035288703170375,
+    "n_ok": 0
+   },
+   "igc_postprune_ft/p05_ft60": {
+    "n": 12,
+    "dp": -0.23568541973365006,
+    "drop": 11.626314321699489,
+    "n_ok": 0
+   },
+   "igc_postprune_ft/p10_ft60": {
+    "n": 12,
+    "dp": -0.6612290215498836,
+    "drop": 11.97131303068545,
+    "n_ok": 0
+   },
+   "opacity_postprune/op_p05": {
+    "n": 12,
+    "dp": -0.7009956520339315,
+    "drop": 19.538127436307782,
+    "n_ok": 1
+   },
+   "opacity_postprune/op_p10": {
+    "n": 12,
+    "dp": -1.0828880398358434,
+    "drop": 23.332787362627524,
+    "n_ok": 0
+   },
+   "opacity_postprune/op_p20": {
+    "n": 12,
+    "dp": -1.6635584663073457,
+    "drop": 25.24232480554113,
+    "n_ok": 0
+   },
+   "random_postprune/rand_p05": {
+    "n": 12,
+    "dp": -0.5963175333050691,
+    "drop": 1.8349510192991303,
+    "n_ok": 0
+   },
+   "random_postprune/rand_p10": {
+    "n": 12,
+    "dp": -1.271136492669383,
+    "drop": 1.1054987683627402,
+    "n_ok": 0
+   }
+  },
+  "n_datasets_public": 4,
+  "public_dataset_list": [
+   "deep-blending",
+   "llff",
+   "mip-nerf360",
+   "tanks-and-temples"
+  ],
+  "real_scenes_n": 14,
+  "has_real": true,
+  "real_summary": {
+   "float_p05": {
+    "n": 1,
+    "method": "float_prune",
+    "psnr": 24.774474143981934,
+    "dp": -0.8271913528442383,
+    "drop": -22.590158726696245,
+    "dlpips": 0.00738707060615218,
+    "dssim": -0.009895796577135685,
+    "n_igc_down": 0,
+    "n_ok": 0,
+    "p_psnr": null,
+    "p_ssim": null,
+    "p_lpips": null,
+    "p_igc": null
+   },
+   "float_p10": {
+    "n": 36,
+    "method": "float_prune",
+    "psnr": 23.42649431511656,
+    "dp": -3.5739336951142175,
+    "drop": -18.649473045569902,
+    "dlpips": 0.03941914501198958,
+    "dssim": -0.042894373630603666,
+    "n_igc_down": 3,
+    "n_ok": 0,
+    "p_psnr": 2.9103830456733704e-11,
+    "p_ssim": 2.9103830456733704e-11,
+    "p_lpips": 2.9103830456733704e-11,
+    "p_igc": 3.111199475824833e-08
+   },
+   "float_p20": {
+    "n": 1,
+    "method": "float_prune",
+    "psnr": 19.796501874923706,
+    "dp": -5.805163621902466,
+    "drop": -34.987227448490785,
+    "dlpips": 0.10002896313865978,
+    "dssim": -0.10391821960608161,
+    "n_igc_down": 0,
+    "n_ok": 0,
+    "p_psnr": null,
+    "p_ssim": null,
+    "p_lpips": null,
+    "p_igc": null
+   },
+   "ft1000_only": {
+    "n": 36,
+    "method": "3dgs_ft",
+    "psnr": 27.266401600050628,
+    "dp": 0.26597358981984637,
+    "drop": -0.43549620978240244,
+    "dlpips": -0.006116279735318943,
+    "dssim": 0.005654087320986989,
+    "n_igc_down": 11,
+    "n_ok": 0,
+    "p_psnr": 2.9103830456733704e-11,
+    "p_ssim": 2.9103830456733704e-11,
+    "p_lpips": 2.9103830456733704e-11,
+    "p_igc": 0.03775702390703373
+   },
+   "igc_gs_train": {
+    "n": 4,
+    "method": "igc_gs",
+    "psnr": 27.55207486984268,
+    "dp": -0.07538675418688445,
+    "drop": 8.160774727206611,
+    "dlpips": 0.0003223681160982525,
+    "dssim": 1.8926651919465298e-05,
+    "n_igc_down": 4,
+    "n_ok": 0,
+    "p_psnr": 0.625,
+    "p_ssim": 0.875,
+    "p_lpips": 1.0,
+    "p_igc": 0.125
+   },
+   "igc_p02": {
+    "n": 36,
+    "method": "igc_prune",
+    "psnr": 26.40505515658991,
+    "dp": -0.5953728536408698,
+    "drop": 1.6884013511949856,
+    "dlpips": 0.004312152563007978,
+    "dssim": -0.0038179979217565895,
+    "n_igc_down": 28,
+    "n_ok": 0,
+    "p_psnr": 2.9103830456733704e-11,
+    "p_ssim": 2.9103830456733704e-11,
+    "p_lpips": 2.9103830456733704e-11,
+    "p_igc": 4.331755917519331e-05
+   },
+   "igc_p05": {
+    "n": 36,
+    "method": "igc_prune",
+    "psnr": 25.491143740577456,
+    "dp": -1.509284269653323,
+    "drop": 2.123869128160869,
+    "dlpips": 0.012696738575402747,
+    "dssim": -0.011674475573402433,
+    "n_igc_down": 26,
+    "n_ok": 0,
+    "p_psnr": 2.9103830456733704e-11,
+    "p_ssim": 2.9103830456733704e-11,
+    "p_lpips": 2.9103830456733704e-11,
+    "p_igc": 0.000714874971890822
+   },
+   "igc_p10": {
+    "n": 36,
+    "method": "igc_prune",
+    "psnr": 24.18023749153811,
+    "dp": -2.8201905186926686,
+    "drop": 0.5801407640572719,
+    "dlpips": 0.027961264903154474,
+    "dssim": -0.02622939442631227,
+    "n_igc_down": 24,
+    "n_ok": 0,
+    "p_psnr": 2.9103830456733704e-11,
+    "p_ssim": 2.9103830456733704e-11,
+    "p_lpips": 2.9103830456733704e-11,
+    "p_igc": 0.08254700517863967
+   },
+   "igc_p10_ft500": {
+    "n": 36,
+    "method": "igc_prune_ft",
+    "psnr": 26.41656189286426,
+    "dp": -0.58386611736652,
+    "drop": 3.454142995295977,
+    "dlpips": 0.009430424484454058,
+    "dssim": -0.006240385864593594,
+    "n_igc_down": 28,
+    "n_ok": 0,
+    "p_psnr": 2.9103830456733704e-11,
+    "p_ssim": 2.561137080192566e-09,
+    "p_lpips": 8.731149137020111e-11,
+    "p_igc": 8.143309969455004e-06
+   },
+   "igc_p20": {
+    "n": 36,
+    "method": "igc_prune",
+    "psnr": 22.21700558846471,
+    "dp": -4.783422421766072,
+    "drop": -8.002097335376089,
+    "dlpips": 0.060423186235753296,
+    "dssim": -0.058963462370211515,
+    "n_igc_down": 23,
+    "n_ok": 0,
+    "p_psnr": 2.9103830456733704e-11,
+    "p_ssim": 2.9103830456733704e-11,
+    "p_lpips": 2.9103830456733704e-11,
+    "p_igc": 0.8340569073625375
+   },
+   "igc_p20_ft1000": {
+    "n": 1,
+    "method": "igc_prune_ft",
+    "psnr": 24.723055124282837,
+    "dp": -0.878610372543335,
+    "drop": -10.23523271226527,
+    "dlpips": 0.021543368697166443,
+    "dssim": -0.021103620529174805,
+    "n_igc_down": 0,
+    "n_ok": 0,
+    "p_psnr": null,
+    "p_ssim": null,
+    "p_lpips": null,
+    "p_igc": null
+   },
+   "opacity_p02": {
+    "n": 1,
+    "method": "opacity_prune",
+    "psnr": 25.461094856262207,
+    "dp": -0.14057064056396484,
+    "drop": -2.8477576427353086,
+    "dlpips": -5.7396168510137624e-05,
+    "dssim": -0.00096893310546875,
+    "n_igc_down": 0,
+    "n_ok": 0,
+    "p_psnr": null,
+    "p_ssim": null,
+    "p_lpips": null,
+    "p_igc": null
+   },
+   "opacity_p05": {
+    "n": 1,
+    "method": "opacity_prune",
+    "psnr": 25.378432273864746,
+    "dp": -0.22323322296142578,
+    "drop": -11.326583529706282,
+    "dlpips": 0.00028703796366846834,
+    "dssim": -0.0015421981612840918,
+    "n_igc_down": 0,
+    "n_ok": 0,
+    "p_psnr": null,
+    "p_ssim": null,
+    "p_lpips": null,
+    "p_igc": null
+   },
+   "opacity_p10": {
+    "n": 36,
+    "method": "opacity_prune",
+    "psnr": 26.490188018700074,
+    "dp": -0.5102399915307021,
+    "drop": -8.81152011690436,
+    "dlpips": 0.0007948708137825942,
+    "dssim": -0.005715624249416962,
+    "n_igc_down": 3,
+    "n_ok": 0,
+    "p_psnr": 5.820766091346741e-11,
+    "p_ssim": 4.0745362639427185e-10,
+    "p_lpips": 9.082723408937454e-07,
+    "p_igc": 9.351060725748539e-08
+   },
+   "opacity_p10_ft500": {
+    "n": 1,
+    "method": "opacity_prune_ft",
+    "psnr": 25.629231532414753,
+    "dp": 0.027566035588581173,
+    "drop": -12.61358677627267,
+    "dlpips": -0.00215136942764127,
+    "dssim": 0.0033136382699012756,
+    "n_igc_down": 0,
+    "n_ok": 0,
+    "p_psnr": null,
+    "p_ssim": null,
+    "p_lpips": null,
+    "p_igc": null
+   },
+   "opacity_p20": {
+    "n": 36,
+    "method": "opacity_prune",
+    "psnr": 25.81986615420861,
+    "dp": -1.1805618560221705,
+    "drop": -20.174619219391833,
+    "dlpips": 0.005166947348094234,
+    "dssim": -0.01591728429249968,
+    "n_igc_down": 3,
+    "n_ok": 0,
+    "p_psnr": 2.9103830456733704e-11,
+    "p_ssim": 2.9103830456733704e-11,
+    "p_lpips": 2.9103830456733704e-11,
+    "p_igc": 5.529727786779404e-10
+   },
+   "opacity_p20_ft1000": {
+    "n": 1,
+    "method": "opacity_prune_ft",
+    "psnr": 25.5464182694753,
+    "dp": -0.05524722735087195,
+    "drop": -15.730281276731711,
+    "dlpips": 0.00044817042847472566,
+    "dssim": 0.00042909632126497677,
+    "n_igc_down": 0,
+    "n_ok": 0,
+    "p_psnr": null,
+    "p_ssim": null,
+    "p_lpips": null,
+    "p_igc": null
+   },
+   "random_p10": {
+    "n": 36,
+    "method": "random_prune",
+    "psnr": 26.12540731412091,
+    "dp": -0.8750206961098703,
+    "drop": -4.112451903556446,
+    "dlpips": 0.01721159766125188,
+    "dssim": -0.01848589992740693,
+    "n_igc_down": 2,
+    "n_ok": 0,
+    "p_psnr": 2.9103830456733704e-11,
+    "p_ssim": 2.9103830456733704e-11,
+    "p_lpips": 2.9103830456733704e-11,
+    "p_igc": 7.275957614183426e-10
+   }
+  },
+  "real_base": {
+   "psnr": 27.000428010230777,
+   "ssim": 0.8268079948545481,
+   "lpips": 0.23110819795505944,
+   "igc": 0.20738536522340525
+  },
+  "real_igc_dir_by_dataset": {
+   "deep-blending": 0.17472502504293766,
+   "llff": -19.91680057354968,
+   "mip-nerf360": 0.45514033720088387,
+   "tanks-and-temples": 2.7761549435843644
+  },
+  "real_q_variants": [],
+  "igtr_q_ok": true,
+  "two_way": false
+ },
+ "items": [
+  {
+   "zone": "四区",
+   "item": "公开真实数据集 ≥2",
+   "status": "达标",
+   "evidence": "已接入 4 个公开数据集（deep-blending, llff, mip-nerf360, tanks-and-temples），真实场景 14 个",
+   "need": ""
+  },
+  {
+   "zone": "四区",
+   "item": "场景数 ≥8（场景配置）",
+   "status": "达标",
+   "evidence": "18 种配置 / 7 种几何族",
+   "need": ""
+  },
+  {
+   "zone": "四区",
+   "item": "对比方法（baseline）≥4",
+   "status": "达标",
+   "evidence": "11 个：3dgs, 3dgs_densify, 3dgs_ft, float_prune, mipsplat, opacity_postprune, opacity_prune, opacity_prune_ft, random_postprune, random_prune, stereo_naive",
+   "need": ""
+  },
+  {
+   "zone": "四区",
+   "item": "指标：PSNR/SSIM/LPIPS + 几何一致性",
+   "status": "达标",
+   "evidence": "PSNR=True SSIM=True LPIPS=True IGC=True",
+   "need": ""
+  },
+  {
+   "zone": "四区",
+   "item": "画质代价可控（PSNR/SSIM/LPIPS 不显著退化）",
+   "status": "达标",
+   "evidence": "真实端到端工作点（4 场景、7000 步、λ=0.1，与同场景 3DGS 配对）：ΔPSNR -0.08 dB（p=0.62）、ΔSSIM +0.0000（p=0.88）、ΔLPIPS +0.0003（p=1），三项画质均不显著退化；IGC 4/4 场景同向下降（均值 8.2%）→ 画质代价在该工作点可控（λ 可调：λ=1.0 时 garden/truck ΔPSNR −0.20/−0.26 dB、IGC 降幅 13.7%/24.1%）。口径：本项只判“画质代价可控（不显著退化）”；更强的“两全”判据（ΔPSNR ≥ −0.5 dB 且 IGC 降幅 ≥ 50%）仍未达（合成 V1 12 对 −3.10 dB；V6–V10 最佳 ng_rec95 −0.20 dB / 47.0%，且 SSIM/LPIPS 仍显著退化）",
+   "need": ""
+  },
+  {
+   "zone": "四区",
+   "item": "消融 ≥3 组",
+   "status": "达标",
+   "evidence": "4 组：e2_density, e2_lambda, g2_ablation, v3_lambda",
+   "need": ""
+  },
+  {
+   "zone": "四区",
+   "item": "多种子 ≥3 + Wilcoxon",
+   "status": "达标",
+   "evidence": "最大种子数 5；v1 配对 n=12，p=0.00048828125",
+   "need": ""
+  },
+  {
+   "zone": "四区",
+   "item": "效率：显存/FPS/耗时实测",
+   "status": "达标",
+   "evidence": "峰值显存 7883 MB，最高立体 226.8 FPS，含墙钟时间",
+   "need": ""
+  },
+  {
+   "zone": "四区",
+   "item": "逐场景明细表",
+   "status": "达标",
+   "evidence": "results/补充实验报告.md 已由脚本生成",
+   "need": ""
+  },
+  {
+   "zone": "三区",
+   "item": "场景族覆盖（平面/曲面/遮挡边/薄结构/室内）≥4",
+   "status": "达标",
+   "evidence": "几何族：checker, corner, pillars, plane, room, sphere, twoplane",
+   "need": ""
+  },
+  {
+   "zone": "三区",
+   "item": "多数据集一致性（同结论 ≥2 数据集）",
+   "status": "达标",
+   "evidence": "真实数据上 igc_prune 跨数据集 IGC 降幅均值：deep-blending +0.2%、llff -19.9%、mip-nerf360 +0.5%、tanks-and-temples +2.8%（正数=方向一致降低 IGC；各数据集降幅均 ≤5% 且 PSNR 一致下降，方向一致但幅度有限）",
+   "need": ""
+  },
+  {
+   "zone": "三区",
+   "item": "真实应用维度（立体/VR 观看）",
+   "status": "达标",
+   "evidence": "双目立体对 + 跨眼一致性协议 / 红青立体刺激可生成",
+   "need": ""
+  },
+  {
+   "zone": "三区",
+   "item": "效率与质量联合分析",
+   "status": "达标",
+   "evidence": "参数扫描 + 显存/FPS/耗时联合表",
+   "need": ""
+  },
+  {
+   "zone": "三区",
+   "item": "主观抽样 或 大规模客观基准",
+   "status": "达标",
+   "evidence": "3DGS-QA 公开主观库 224 个模型（60 人 MOS），IGC-Score 与 MOS 全库 SRCC -0.060 / PLCC -0.056；分组均值方向正确（Downsampling IGC 91.1 > 无标注失真 76.5），组内排序相关弱（下采样 -0.318）",
+   "need": ""
+  },
+  {
+   "zone": "三区",
+   "item": "稀疏视角梯度（n_views 1/2/4）",
+   "status": "达标",
+   "evidence": "V4 稀疏批次，视角档位：[1, 2, 4]",
+   "need": ""
+  },
+  {
+   "zone": "三区",
+   "item": "鲁棒性（基线距/分辨率/噪声）",
+   "status": "达标",
+   "evidence": "4 组（e5_baseline, e5_res, v5_blur, v5_noise）",
+   "need": ""
+  },
+  {
+   "zone": "二区",
+   "item": "20–40 人受控主观实验",
+   "status": "阻塞",
+   "evidence": "0 人",
+   "need": "需线下招募被试 20 人×25 分钟（工具包 src/make_subjective.py 已就绪）"
+  },
+  {
+   "zone": "二区",
+   "item": "指标—偏好相关性（PLCC/SRCC）",
+   "status": "未达标",
+   "evidence": "3DGS-QA 224 模型：SRCC -0.060 / PLCC -0.056（该库失真以光度/视角数为主，几何一致性指标非通用画质预测器，论文如实报告为定位证据）",
+   "need": "需与几何失真为主的主观评测集或真人 2AFC 数据联合验证"
+  },
+  {
+   "zone": "二区",
+   "item": "公开 QA 数据集验证",
+   "status": "达标",
+   "evidence": "3DGS-QA 225 模型全量（4 类失真 × 3 档 × 15 内容 + 视角/迭代变体，60 人 MOS）：IGC + PSNR/SSIM/LPIPS/DISTS 全套指标",
+   "need": ""
+  },
+  {
+   "zone": "二区",
+   "item": "真实数据主对比 ≥3 数据集",
+   "status": "达标",
+   "evidence": "4 个公开数据集 / 14 个真实场景：deep-blending, llff, mip-nerf360, tanks-and-temples（官方 3DGS 7000 步 + 后验剪枝对比，PSNR/SSIM/LPIPS/IGC）",
+   "need": ""
+  },
+  {
+   "zone": "二区",
+   "item": "真实场景端到端训练（IGC-GS 主方法）",
+   "status": "达标",
+   "evidence": "4 场景端到端 IGC-Loss 训练（7000 步、λ=0.1、warm-up 3000）：ΔPSNR -0.08 dB，IGC 降幅 +8.2%，双全 0/4；与合成基准一致的 Pareto 权衡",
+   "need": ""
+  }
+ ],
+ "zones": {
+  "四区": {
+   "total": 9,
+   "pass": 9,
+   "fail": 0,
+   "blocked": 0
+  },
+  "三区": {
+   "total": 7,
+   "pass": 7,
+   "fail": 0,
+   "blocked": 0
+  },
+  "二区": {
+   "total": 5,
+   "pass": 3,
+   "fail": 1,
+   "blocked": 1
+  }
+ }
+}

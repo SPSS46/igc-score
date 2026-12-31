@@ -1,0 +1,66 @@
+[
+ {
+  "dataset": "synthetic",
+  "scene": "plane_f25",
+  "method": "3dgs",
+  "mean": 0.140100200651731,
+  "std": 0.0051387577172061355,
+  "n": 2
+ },
+ {
+  "dataset": "synthetic",
+  "scene": "plane_f25",
+  "method": "igc_gs",
+  "mean": 0.11917893493310072,
+  "std": 0.022123147249649318,
+  "n": 2
+ },
+ {
+  "dataset": "synthetic",
+  "scene": "plane_f40",
+  "method": "3dgs",
+  "mean": 0.16868111596573668,
+  "std": 0.0020745696804499725,
+  "n": 2
+ },
+ {
+  "dataset": "synthetic",
+  "scene": "plane_f40",
+  "method": "igc_gs",
+  "mean": 0.12153888563822465,
+  "std": 0.010473759605935391,
+  "n": 2
+ },
+ {
+  "dataset": "synthetic",
+  "scene": "plane_f55",
+  "method": "3dgs",
+  "mean": 0.17331778895825378,
+  "std": 0.009829980525719331,
+  "n": 2
+ },
+ {
+  "dataset": "synthetic",
+  "scene": "plane_f55",
+  "method": "igc_gs",
+  "mean": 0.09813522862491267,
+  "std": 0.019645179337917408,
+  "n": 2
+ },
+ {
+  "dataset": "synthetic",
+  "scene": "plane_f70",
+  "method": "3dgs",
+  "mean": 0.21619585835435745,
+  "std": 0.00905842221479479,
+  "n": 2
+ },
+ {
+  "dataset": "synthetic",
+  "scene": "plane_f70",
+  "method": "igc_gs",
+  "mean": 0.11406721978572137,
+  "std": 0.015463514032055252,
+  "n": 2
+ }
+]

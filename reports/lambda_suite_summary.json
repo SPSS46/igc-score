@@ -1,0 +1,160 @@
+{
+ "exp_dir": "runs/lambda_suite",
+ "n_rows": 16,
+ "experiments": {
+  "E1_multi_geometry": {},
+  "E2_lambda_sweep": {},
+  "E2_density_control": {
+   "density_on_igc_gs": {
+    "n": 0,
+    "igc": null,
+    "psnr": null,
+    "floater": null,
+    "n_gauss": null,
+    "n_split": null,
+    "n_prune": null
+   },
+   "no_density_lambda035": {
+    "n": 0,
+    "igc": null,
+    "psnr": null,
+    "floater": null
+   }
+  },
+  "E3_external_validity_proxy": {},
+  "E5_robustness": {},
+  "E6_overhead": {},
+  "OTHER": {
+   "v6_lambda2": {
+    "checker_f55_l0.00": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 1.0994243966474426,
+      "psnr": 23.665306476984853,
+      "floater": 0.07374674479166667,
+      "E_disp": 0.0489626143951801,
+      "E_occ": 0.4830742807952525,
+      "peak_mem_mb": 2672.85,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "checker_f55_l0.02": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.07874088017737568,
+      "psnr": 22.57757285802002,
+      "floater": 0.009627278645833334,
+      "E_disp": 0.00207425586706549,
+      "E_occ": 0.04420253893680616,
+      "peak_mem_mb": 2672.85,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "checker_f55_l0.05": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.06740787338573939,
+      "psnr": 22.034315759726887,
+      "floater": 0.010514322916666667,
+      "E_disp": 0.001805728305379041,
+      "E_occ": 0.03666348142638921,
+      "peak_mem_mb": 2672.85,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "checker_f55_l0.10": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.02400499887695719,
+      "psnr": 21.423022783335014,
+      "floater": 0.0022135416666666666,
+      "E_disp": 0.0007993286726635214,
+      "E_occ": 0.015788351757173767,
+      "peak_mem_mb": 2672.85,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "room_f55_l0.00": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.29426659907186725,
+      "psnr": 23.850857188853908,
+      "floater": 0.06805013020833334,
+      "E_disp": 0.01039230134383631,
+      "E_occ": 0.1668084637335496,
+      "peak_mem_mb": 2672.85,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "room_f55_l0.02": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.15046667126711866,
+      "psnr": 23.975292470763776,
+      "floater": 0.035538736979166666,
+      "E_disp": 0.006004139714034673,
+      "E_occ": 0.08828343311877321,
+      "peak_mem_mb": 2672.85,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "room_f55_l0.05": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.13838187958624226,
+      "psnr": 21.609815914833757,
+      "floater": 0.02392578125,
+      "E_disp": 0.0044229214733006485,
+      "E_occ": 0.07724906588527007,
+      "peak_mem_mb": 2672.85,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "room_f55_l0.10": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.1255473154951426,
+      "psnr": 20.091818091287145,
+      "floater": 0.017781575520833336,
+      "E_disp": 0.003567513197258217,
+      "E_occ": 0.06597858326003983,
+      "peak_mem_mb": 2672.85,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    }
+   }
+  }
+ }
+}

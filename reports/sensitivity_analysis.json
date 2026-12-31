@@ -1,0 +1,326 @@
+{
+ "pairs_dir": "runs_3dgs/pairs",
+ "scenes": [
+  "bicycle",
+  "bonsai",
+  "counter",
+  "drjohnson",
+  "garden",
+  "kitchen",
+  "playroom",
+  "room",
+  "stump",
+  "train",
+  "truck"
+ ],
+ "n_scenes": 11,
+ "n_views": {
+  "bicycle": 25,
+  "bonsai": 37,
+  "counter": 30,
+  "drjohnson": 33,
+  "garden": 24,
+  "kitchen": 35,
+  "playroom": 29,
+  "room": 39,
+  "stump": 16,
+  "train": 38,
+  "truck": 32
+ },
+ "wall_sec": 362.3,
+ "settings": {
+  "default": {
+   "label": "default (top-2%, 0.7/0.3, top-20% boundary, 8 px)",
+   "per_scene": {
+    "bicycle": 0.21444235590706867,
+    "bonsai": 0.34281381604209393,
+    "counter": 0.174096771422572,
+    "drjohnson": 0.14119978322297,
+    "garden": 0.18528103458383957,
+    "kitchen": 0.12284585975589855,
+    "playroom": 0.17020759929371862,
+    "room": 0.17104457766616074,
+    "stump": 0.2207871557854577,
+    "train": 0.22994234113677262,
+    "truck": 0.24724370771306703
+   },
+   "spearman_vs_default": 1.0,
+   "kendall_vs_default": 1.0,
+   "mean_rel_change_pct": 0.0,
+   "max_abs_rel_change_pct": 0.0
+  },
+  "tail_1pct": {
+   "label": "tail fraction 1%",
+   "per_scene": {
+    "bicycle": 0.26865959941496537,
+    "bonsai": 0.41080728125870836,
+    "counter": 0.2211686117146481,
+    "drjohnson": 0.1750722370482689,
+    "garden": 0.22485965808058864,
+    "kitchen": 0.16052589671333048,
+    "playroom": 0.2163829664622358,
+    "room": 0.21373065034756705,
+    "stump": 0.27375415448768275,
+    "train": 0.2734478840499877,
+    "truck": 0.2904755014281105
+   },
+   "spearman_vs_default": 0.9818181818181818,
+   "kendall_vs_default": 0.9272727272727274,
+   "mean_rel_change_pct": 23.69621337687011,
+   "max_abs_rel_change_pct": 30.67261447174876
+  },
+  "tail_5pct": {
+   "label": "tail fraction 5%",
+   "per_scene": {
+    "bicycle": 0.14762479600035966,
+    "bonsai": 0.26139410025743076,
+    "counter": 0.11273110760942659,
+    "drjohnson": 0.09925298727111284,
+    "garden": 0.13614719748788695,
+    "kitchen": 0.0811026663605645,
+    "playroom": 0.11687936057820483,
+    "room": 0.1176485963894838,
+    "stump": 0.15764557345656582,
+    "train": 0.17422683696006327,
+    "truck": 0.19132428251542571
+   },
+   "spearman_vs_default": 0.9727272727272729,
+   "kendall_vs_default": 0.9272727272727274,
+   "mean_rel_change_pct": -28.941625853722996,
+   "max_abs_rel_change_pct": 35.248019427193825
+  },
+  "tail_10pct": {
+   "label": "tail fraction 10%",
+   "per_scene": {
+    "bicycle": 0.10364958440715043,
+    "bonsai": 0.20014620264786023,
+    "counter": 0.07622053632474611,
+    "drjohnson": 0.07198481881042357,
+    "garden": 0.10251943423585591,
+    "kitchen": 0.05743444598901837,
+    "playroom": 0.08454636027314687,
+    "room": 0.0827993797296994,
+    "stump": 0.11649014185806661,
+    "train": 0.1351039907439169,
+    "truck": 0.15039213952097857
+   },
+   "spearman_vs_default": 0.9636363636363637,
+   "kendall_vs_default": 0.8909090909090909,
+   "mean_rel_change_pct": -47.81915779083766,
+   "max_abs_rel_change_pct": 56.219442955813506
+  },
+  "tw_0.5": {
+   "label": "tail weight 0.5 (mean weight 0.5)",
+   "per_scene": {
+    "bicycle": 0.1672510942344445,
+    "bonsai": 0.27523536264527576,
+    "counter": 0.1355900149560612,
+    "drjohnson": 0.11355657037489067,
+    "garden": 0.1481882159314776,
+    "kitchen": 0.09691024390017547,
+    "playroom": 0.13495592931981934,
+    "room": 0.13587150692627795,
+    "stump": 0.17395854770060737,
+    "train": 0.18553876901071317,
+    "truck": 0.20098664016808515
+   },
+   "spearman_vs_default": 0.990909090909091,
+   "kendall_vs_default": 0.9636363636363636,
+   "mean_rel_change_pct": -20.459200752807273,
+   "max_abs_rel_change_pct": 22.118018704118427
+  },
+  "tw_0.0": {
+   "label": "tail weight 0.0 (global mean only)",
+   "per_scene": {
+    "bicycle": 0.04927294005288416,
+    "bonsai": 0.10628922915323039,
+    "counter": 0.03932312378978427,
+    "drjohnson": 0.04444853825469243,
+    "garden": 0.0554561693005727,
+    "kitchen": 0.03207120426086774,
+    "playroom": 0.046826754385071064,
+    "room": 0.04793883007657084,
+    "stump": 0.05688702748848147,
+    "train": 0.07452983869556455,
+    "truck": 0.08534397130563047
+   },
+   "spearman_vs_default": 0.9363636363636365,
+   "kendall_vs_default": 0.8545454545454545,
+   "mean_rel_change_pct": -71.60720263482546,
+   "max_abs_rel_change_pct": 77.41306546441449
+  },
+  "tw_0.9": {
+   "label": "tail weight 0.9 (mean weight 0.1)",
+   "per_scene": {
+    "bicycle": 0.26163361757969283,
+    "bonsai": 0.410392269438912,
+    "counter": 0.2126035278890828,
+    "drjohnson": 0.16884299607104933,
+    "garden": 0.22237385323620154,
+    "kitchen": 0.14878147561162167,
+    "playroom": 0.205459269267618,
+    "room": 0.20621764840604362,
+    "stump": 0.26761576387030805,
+    "train": 0.27434591326283203,
+    "truck": 0.29350077525804896
+   },
+   "spearman_vs_default": 1.0,
+   "kendall_vs_default": 1.0,
+   "mean_rel_change_pct": 20.459200752807284,
+   "max_abs_rel_change_pct": 22.118018704118445
+  },
+  "bnd_70": {
+   "label": "occlusion boundary top 30% (p70)",
+   "per_scene": {
+    "bicycle": 0.22107276047188923,
+    "bonsai": 0.34957361352121497,
+    "counter": 0.1765961545621234,
+    "drjohnson": 0.1510795296309187,
+    "garden": 0.1886884038785659,
+    "kitchen": 0.12565869500273194,
+    "playroom": 0.17686132565248242,
+    "room": 0.17681559433739144,
+    "stump": 0.2250178575601207,
+    "train": 0.2422977160682099,
+    "truck": 0.2554944314618063
+   },
+   "spearman_vs_default": 0.9636363636363637,
+   "kendall_vs_default": 0.8909090909090909,
+   "mean_rel_change_pct": 3.2304413507664878,
+   "max_abs_rel_change_pct": 6.996998283168389
+  },
+  "bnd_90": {
+   "label": "occlusion boundary top 10% (p90)",
+   "per_scene": {
+    "bicycle": 0.2030993515923181,
+    "bonsai": 0.33456029032678725,
+    "counter": 0.17016114980712238,
+    "drjohnson": 0.12552446585513585,
+    "garden": 0.17942730454703917,
+    "kitchen": 0.11801126904530729,
+    "playroom": 0.1607056817812276,
+    "room": 0.1627324421041362,
+    "stump": 0.2140368851159668,
+    "train": 0.21239608458300913,
+    "truck": 0.23333675816929242
+   },
+   "spearman_vs_default": 0.990909090909091,
+   "kendall_vs_default": 0.9636363636363636,
+   "mean_rel_change_pct": -4.991741659872997,
+   "max_abs_rel_change_pct": 11.101516595872598
+  },
+  "wd_0.5": {
+   "label": "depth/occlusion weights 0.5/0.5",
+   "per_scene": {
+    "bicycle": 0.2613052990890414,
+    "bonsai": 0.4015206128260975,
+    "counter": 0.21733781381974515,
+    "drjohnson": 0.21064851352068664,
+    "garden": 0.21856058617774995,
+    "kitchen": 0.15839114358616352,
+    "playroom": 0.23929169877251405,
+    "room": 0.243130623599409,
+    "stump": 0.24937466475143522,
+    "train": 0.29300031742557264,
+    "truck": 0.31997047507187437
+   },
+   "spearman_vs_default": 0.9181818181818183,
+   "kendall_vs_default": 0.8181818181818182,
+   "mean_rel_change_pct": 28.401465760756793,
+   "max_abs_rel_change_pct": 49.184728696112415
+  },
+  "wd_0.9": {
+   "label": "depth/occlusion weights 0.9/0.1",
+   "per_scene": {
+    "bicycle": 0.1847983765590498,
+    "bonsai": 0.31817297307679226,
+    "counter": 0.14238060614859208,
+    "drjohnson": 0.0779564695817208,
+    "garden": 0.17061910307615516,
+    "kitchen": 0.09414625588301073,
+    "playroom": 0.11001561138423901,
+    "room": 0.10999597588842974,
+    "stump": 0.2079214014569267,
+    "train": 0.189378371373714,
+    "truck": 0.2054293503777346
+   },
+   "spearman_vs_default": 0.9545454545454546,
+   "kendall_vs_default": 0.8545454545454545,
+   "mean_rel_change_pct": -20.611869228613365,
+   "max_abs_rel_change_pct": 44.78995094587436
+  },
+  "b_x0.75": {
+   "label": "target disparity 6 px (b x 0.75)",
+   "per_scene": {
+    "bicycle": 0.30134725277880137,
+    "bonsai": 0.45085147100027106,
+    "counter": 0.2669179656983241,
+    "drjohnson": 0.1921036438133728,
+    "garden": 0.2440809290096327,
+    "kitchen": 0.20133566021681082,
+    "playroom": 0.27615257672740834,
+    "room": 0.2747873614805567,
+    "stump": 0.29654582433711885,
+    "train": 0.24887215427091905,
+    "truck": 0.24973727314242566
+   },
+   "spearman_vs_default": 0.5181818181818182,
+   "kendall_vs_default": 0.34545454545454546,
+   "mean_rel_change_pct": 38.49883621821698,
+   "max_abs_rel_change_pct": 63.89291476072193
+  },
+  "b_x1.25": {
+   "label": "target disparity 10 px (b x 1.25)",
+   "per_scene": {
+    "bicycle": 0.2655025446962463,
+    "bonsai": 0.5040020387950077,
+    "counter": 0.22681285719678357,
+    "drjohnson": 0.21446779356336437,
+    "garden": 0.23499266002825828,
+    "kitchen": 0.1722669669682301,
+    "playroom": 0.27502704535782213,
+    "room": 0.25889048006157356,
+    "stump": 0.27049327027512715,
+    "train": 0.25793936027054554,
+    "truck": 0.2883784502513791
+   },
+   "spearman_vs_default": 0.7090909090909092,
+   "kendall_vs_default": 0.6000000000000001,
+   "mean_rel_change_pct": 34.9388818889788,
+   "max_abs_rel_change_pct": 61.58329387116371
+  },
+  "b_65mm": {
+   "label": "fixed 65 mm baseline (instead of Eq. 6)",
+   "per_scene": {
+    "bicycle": 0.21884414209528263,
+    "bonsai": 0.6312650097133494,
+    "counter": 0.23019467551214048,
+    "drjohnson": 0.2288313236372974,
+    "garden": 0.286652844781495,
+    "kitchen": 0.21501849019974192,
+    "playroom": 0.3050316238804554,
+    "room": 0.2352808843257683,
+    "stump": 0.3098850632188048,
+    "train": 0.32088795790892866,
+    "truck": 0.26417969500514327
+   },
+   "spearman_vs_default": 0.6727272727272727,
+   "kendall_vs_default": 0.5272727272727272,
+   "mean_rel_change_pct": 46.70415576055389,
+   "max_abs_rel_change_pct": 84.14223119754215
+  }
+ },
+ "default_scores": {
+  "bicycle": 0.21444235590706867,
+  "bonsai": 0.34281381604209393,
+  "counter": 0.174096771422572,
+  "drjohnson": 0.14119978322297,
+  "garden": 0.18528103458383957,
+  "kitchen": 0.12284585975589855,
+  "playroom": 0.17020759929371862,
+  "room": 0.17104457766616074,
+  "stump": 0.2207871557854577,
+  "train": 0.22994234113677262,
+  "truck": 0.24724370771306703
+ }
+}

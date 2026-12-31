@@ -1,0 +1,131 @@
+{
+ "exp_dir": "runs/seed_suite",
+ "n_rows": 46,
+ "experiments": {
+  "E1_multi_geometry": {
+   "sphere_f40": {
+    "3dgs": {
+     "n": 4,
+     "igc": 0.2526376644844815,
+     "psnr": 25.29629548196656,
+     "floater": 0.07814127604166667
+    },
+    "igc_gs": {
+     "n": 4,
+     "igc": 0.0637821026575713,
+     "psnr": 26.971404999390984,
+     "floater": 0.01357421875
+    }
+   },
+   "sphere_f70": {
+    "3dgs": {
+     "n": 4,
+     "igc": 0.31974377306435053,
+     "psnr": 26.5999330651142,
+     "floater": 0.07998046875
+    },
+    "igc_gs": {
+     "n": 4,
+     "igc": 0.08250581440588797,
+     "psnr": 28.778558756859205,
+     "floater": 0.02215169270833333
+    }
+   },
+   "twoplane_f40": {
+    "3dgs": {
+     "n": 4,
+     "igc": 0.1351874186849454,
+     "psnr": 23.45002913166898,
+     "floater": 0.04939778645833333
+    },
+    "igc_gs": {
+     "n": 4,
+     "igc": 0.06464685601343899,
+     "psnr": 23.57206492468174,
+     "floater": 0.011344401041666667
+    }
+   },
+   "twoplane_f70": {
+    "3dgs": {
+     "n": 4,
+     "igc": 0.15725222793170227,
+     "psnr": 22.305495255734492,
+     "floater": 0.04700520833333333
+    },
+    "igc_gs": {
+     "n": 4,
+     "igc": 0.12303907430908645,
+     "psnr": 21.378734636176183,
+     "floater": 0.028255208333333337
+    }
+   }
+  },
+  "E2_lambda_sweep": {},
+  "E2_density_control": {
+   "density_on_igc_gs": {
+    "n": 0,
+    "igc": null,
+    "psnr": null,
+    "floater": null,
+    "n_gauss": null,
+    "n_split": null,
+    "n_prune": null
+   },
+   "no_density_lambda035": {
+    "n": 0,
+    "igc": null,
+    "psnr": null,
+    "floater": null
+   }
+  },
+  "E3_external_validity_proxy": {
+   "vr_pref": {
+    "scenes": [
+     "bicycle",
+     "bonsai",
+     "counter",
+     "garden",
+     "kitchen",
+     "playroom",
+     "room"
+    ],
+    "n": 7,
+    "target": "vr_pref",
+    "spearman_rho": 0.14285714285714285,
+    "ci95": [
+     -1.0,
+     0.8867924528301887
+    ],
+    "igc_gain": [
+     0.05830074216555543,
+     0.3585125170968411,
+     0.10746615254251177,
+     0.25881313547511325,
+     -0.03414242244489302,
+     0.054100279207990154,
+     0.009712700133173324
+    ],
+    "gt_preference": [
+     100.0,
+     70.0,
+     77.5,
+     86.2,
+     55.0,
+     78.8,
+     80.0
+    ]
+   },
+   "proxy_igc_gain": {
+    "bicycle": 0.0583,
+    "bonsai": 0.35851,
+    "counter": 0.10747,
+    "garden": 0.25881,
+    "kitchen": -0.03414,
+    "playroom": 0.0541,
+    "room": 0.00971
+   }
+  },
+  "E5_robustness": {},
+  "E6_overhead": {}
+ }
+}

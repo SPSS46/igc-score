@@ -1,0 +1,128 @@
+{
+ "exp_dir": "runs/lossform_suite",
+ "n_rows": 12,
+ "experiments": {
+  "E1_multi_geometry": {},
+  "E2_lambda_sweep": {},
+  "E2_density_control": {
+   "density_on_igc_gs": {
+    "n": 0,
+    "igc": null,
+    "psnr": null,
+    "floater": null,
+    "n_gauss": null,
+    "n_split": null,
+    "n_prune": null
+   },
+   "no_density_lambda035": {
+    "n": 0,
+    "igc": null,
+    "psnr": null,
+    "floater": null
+   }
+  },
+  "E3_external_validity_proxy": {},
+  "E5_robustness": {},
+  "E6_overhead": {},
+  "OTHER": {
+   "v8_lossform": {
+    "checker_f55_focus90": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.05622261177933386,
+      "psnr": 21.027674057263475,
+      "floater": 0.004988606770833333,
+      "E_disp": 0.0016772190372937679,
+      "E_occ": 0.028803926353106725,
+      "peak_mem_mb": 2680.82,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "checker_f55_focus98": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.11609386500593014,
+      "psnr": 21.264343885975006,
+      "floater": 0.025455729166666666,
+      "E_disp": 0.004396481500278651,
+      "E_occ": 0.06880337257794619,
+      "peak_mem_mb": 2680.82,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "checker_f55_late_f90": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.026952425221456182,
+      "psnr": 23.31749137411193,
+      "floater": 0.0028238932291666666,
+      "E_disp": 0.0014500873282619338,
+      "E_occ": 0.015133952285923676,
+      "peak_mem_mb": 2680.82,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "room_f55_focus90": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.04266555020948323,
+      "psnr": 17.317682529474247,
+      "floater": 0.00400390625,
+      "E_disp": 0.002074943876719992,
+      "E_occ": 0.024166110681219856,
+      "peak_mem_mb": 2680.82,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "room_f55_focus98": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.1283638804817675,
+      "psnr": 19.56280532111171,
+      "floater": 0.0458251953125,
+      "E_disp": 0.0068688411678014295,
+      "E_occ": 0.08957155143933176,
+      "peak_mem_mb": 2680.82,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    },
+    "room_f55_late_f90": {
+     "igc_gs": {
+      "n": 2,
+      "igc": 0.03922707726961989,
+      "psnr": 18.19425510068533,
+      "floater": 0.003564453125,
+      "E_disp": 0.002343486187635184,
+      "E_occ": 0.02479325509907008,
+      "peak_mem_mb": 2680.82,
+      "device": "cuda",
+      "h": 192,
+      "w": 320,
+      "iters": 1000,
+      "n_gauss": 800
+     }
+    }
+   }
+  }
+ }
+}

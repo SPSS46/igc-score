@@ -1,0 +1,52 @@
+{
+ "n_scenes": 4,
+ "scenes": [
+  "garden",
+  "playroom",
+  "room",
+  "truck"
+ ],
+ "datasets": [
+  "deep-blending",
+  "mip-nerf360",
+  "tanks-and-temples"
+ ],
+ "base_psnr": 27.627461624029564,
+ "base_ssim": 0.8598103689299081,
+ "base_lpips": 0.22942100724231726,
+ "base_igc": 0.1933163729623129,
+ "igc_psnr": 27.55207486984268,
+ "igc_ssim": 0.8598292955818275,
+ "igc_lpips": 0.2297433753584155,
+ "igc_igc": 0.17678990462318422,
+ "d_psnr_mean": -0.07538675418688445,
+ "d_ssim_mean": 1.8926651919465298e-05,
+ "d_lpips_mean": 0.0003223681160982525,
+ "igc_reduction_pct": 8.160774727206611,
+ "igc_delta_abs": -0.01652646833912874,
+ "p_psnr": 0.625,
+ "p_ssim": 0.875,
+ "p_lpips": 1.0,
+ "p_igc": 0.125,
+ "n_two_way": 0,
+ "lam1": {
+  "scenes": [
+   "garden",
+   "truck"
+  ],
+  "d_psnr_mean": -0.2284131149450932,
+  "igc_reduction_pct": 18.905507175357993,
+  "rows": [
+   {
+    "scene": "garden",
+    "d_psnr": -0.19589932759602746,
+    "drop": 13.68415929724577
+   },
+   {
+    "scene": "truck",
+    "d_psnr": -0.26092690229415894,
+    "drop": 24.126855053470216
+   }
+  ]
+ }
+}

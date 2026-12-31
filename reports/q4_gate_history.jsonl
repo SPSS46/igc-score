@@ -1,0 +1,13 @@
+{"time": "2026-12-30 22:02:44", "note": "初评（补齐投稿要素后）", "verdict": "FAIL", "n_pass": 25, "n_total": 26, "failed": ["C7 模板化过渡句"]}
+{"time": "2026-12-30 22:03:00", "note": "复评（修模板句与解析）", "verdict": "FAIL", "n_pass": 25, "n_total": 26, "failed": ["B6 客观指标数（含本文）"]}
+{"time": "2026-12-30 22:03:06", "note": "复评（指标数改由表格解析）", "verdict": "PASS", "n_pass": 26, "n_total": 26, "failed": []}
+{"time": "2026-12-30 22:03:20", "note": "终评（文献 a/b 标注 + 重生成）", "verdict": "PASS", "n_pass": 26, "n_total": 26, "failed": []}
+{"time": "2026-12-30 21:32", "note": "manual 初评（对 21:32 旧稿，人工回填）", "verdict": "FAIL", "n_pass": 19, "n_total": 26, "failed": ["C1 摘要 298>250", "B14 文献 23<40", "B15 文献 DOI 0%", "C3 无 Highlights", "C4 声明 0/7", "C5 无志愿者留白", "C7 模板化过渡句 5"]}
+{"time": "2026-12-30 22:03:51", "note": "交付前终检", "verdict": "PASS", "n_pass": 26, "n_total": 26, "failed": []}
+{"time": "2026-12-30 22:09:37", "note": "手稿从会话记录重建后复检", "verdict": "PASS", "n_pass": 26, "n_total": 26, "failed": []}
+{"time": "2026-12-30 22:41:31", "note": "", "verdict": "FAIL", "n_pass": 23, "n_total": 26, "failed": ["C1 摘要词数", "C5 志愿者实验留白（§6.10 预留 + 占位表）", "C8 格式自检（check_paper_format）"]}
+{"time": "2026-12-30 22:42:39", "note": "", "verdict": "PASS", "n_pass": 26, "n_total": 26, "failed": []}
+{"time": "2026-12-30 22:43:19", "note": "", "verdict": "PASS", "n_pass": 26, "n_total": 26, "failed": []}
+{"time": "2026-12-30 22:59:21", "note": "", "verdict": "FAIL", "n_pass": 25, "n_total": 26, "failed": ["C8 格式自检（check_paper_format）"]}
+{"time": "2026-12-30 22:59:31", "note": "", "verdict": "PASS", "n_pass": 26, "n_total": 26, "failed": []}
+{"time": "2026-12-30 23:01:57", "note": "", "verdict": "PASS", "n_pass": 26, "n_total": 26, "failed": []}
