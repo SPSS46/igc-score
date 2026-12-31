@@ -8,7 +8,7 @@ license: MIT
 repository-code: "https://github.com/SPSS46/igc-score"
 identifiers:
   - type: doi
-    value: "[Zenodo DOI]"
+    value: "10.5281/zenodo.25822218"
     description: "Archived release (Zenodo)"
 keywords:
   - 3D Gaussian Splatting
