@@ -1,0 +1,76 @@
+{
+ "n_subjects": 6,
+ "overall": {
+  "degraded_chosen": 18,
+  "valid": 127,
+  "rate": 0.14173228346456693,
+  "p_binom": 7.460148976672122e-13
+ },
+ "per_subject": {
+  "06": {
+   "degraded_chosen": 5,
+   "valid": 24,
+   "rate": 0.20833333333333334,
+   "p_binom": 0.006610751152038574
+  },
+  "09": {
+   "degraded_chosen": 2,
+   "valid": 24,
+   "rate": 0.08333333333333333,
+   "p_binom": 3.5881996154785156e-05
+  },
+  "111": {
+   "degraded_chosen": 0,
+   "valid": 17,
+   "rate": 0.0,
+   "p_binom": 1.52587890625e-05
+  },
+  "1111": {
+   "degraded_chosen": 2,
+   "valid": 23,
+   "rate": 0.08695652173913043,
+   "p_binom": 6.604194641113281e-05
+  },
+  "555": {
+   "degraded_chosen": 1,
+   "valid": 20,
+   "rate": 0.05,
+   "p_binom": 4.00543212890625e-05
+  },
+  "S49": {
+   "degraded_chosen": 8,
+   "valid": 19,
+   "rate": 0.42105263157894735,
+   "p_binom": 0.6476058959960938
+  }
+ },
+ "per_cond": {
+  "keep10": {
+   "degraded_chosen": 2,
+   "valid": 35,
+   "rate": 0.05714285714285714
+  },
+  "keep50": {
+   "degraded_chosen": 10,
+   "valid": 47,
+   "rate": 0.2127659574468085
+  },
+  "sparse12": {
+   "degraded_chosen": 2,
+   "valid": 14,
+   "rate": 0.14285714285714285
+  },
+  "iter1000": {
+   "degraded_chosen": 3,
+   "valid": 20,
+   "rate": 0.15
+  },
+  "keep25": {
+   "degraded_chosen": 1,
+   "valid": 11,
+   "rate": 0.09090909090909091
+  }
+ },
+ "ties": 14,
+ "bad": 3
+}

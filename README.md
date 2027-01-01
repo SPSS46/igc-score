@@ -177,6 +177,8 @@ They are independent reimplementations and do not include code from the official
   local dataset paths and accept environment/argument overrides.
 - `results/` — masked summaries, batch-2 sensitivity, statistics, perfect-pair floor,
   warp ablation, visibility/depth audits, per-model QA visibility (`qa_visibility.jsonl`).
+- `results/subjective_2afc.json` — preliminary 2AFC stereo-viewing study (6 subjects, 127 valid
+  trials, 14.2% degraded-selection rate, p = 7.5e-13; paper supplementary Section S15).
 - `reports/upgrade_v2_report.md` — full v2 measurement report.
 
 Reproducibility details (training configuration, software environment, protocol card, symbol
