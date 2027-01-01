@@ -7,7 +7,7 @@ This folder is the complete, self-contained reproducibility package of the paper
 and the loss, all 849 per-unit JSONL results, every analysis/figure script, the rendered
 figures and the generated reports.
 
-Release v1.1.0 — source: https://github.com/SPSS46/igc-score, archived at https://doi.org/10.5281/zenodo.25822218.
+Release v1.1.1 — source: https://github.com/SPSS46/igc-score, archived at https://doi.org/10.5281/zenodo.25822218.
 
 ## Layout
 
@@ -100,7 +100,7 @@ Please cite the archived release (Zenodo) and the paper:
 
 `CITATION.cff` (GitHub's "Cite this repository") and `.zenodo.json` (the Zenodo deposit
 metadata) carry the same fields; the archived release is Zenodo DOI 10.5281/zenodo.25822218
-(release `v1.1.0`).
+(release `v1.1.1`).
 
 ## Reproducing the numbers
 
@@ -178,8 +178,19 @@ They are independent reimplementations and do not include code from the official
 - `results/` — masked summaries, batch-2 sensitivity, statistics, perfect-pair floor,
   warp ablation, visibility/depth audits, per-model QA visibility (`qa_visibility.jsonl`).
 - `results/subjective_2afc.json` — preliminary 2AFC stereo-viewing study (6 subjects, 127 valid
-  trials, 14.2% degraded-selection rate, p = 7.5e-13; paper supplementary Section S15).
+  trials, 14.2% degraded-selection rate, exact binomial p = 4.6e-17; paper supplementary Section S15).
 - `reports/upgrade_v2_report.md` — full v2 measurement report.
 
 Reproducibility details (training configuration, software environment, protocol card, symbol
 table) are in paper supplementary Sections S11–S12; a 12-item reviewer FAQ is Section S14.
+
+## v1.1.1 additions (corrections)
+
+- `results/jsonl/pairs_metrics.jsonl` and `results/jsonl/real_deg_suite/`
+  (`gauss_keep.jsonl`, `iters.jsonl`, `sparse.jsonl`, `pairs.jsonl`) — the 88 seed-0
+  training-degradation units of paper Table 10 (keep 10-75% / sparse 12-24 views /
+  iter 1000-3000, 11 scenes each) plus their 11 seed-0 baselines (99 units). These were
+  referenced by paper Sections 5.1/6.6/6.9 but missing from the v1.1.0 archive.
+- `scripts/analyze_subjective.py` — fixed the exact two-sided binomial test: the absolute
+  `obs + 1e-12` tolerance truncated the pmf sum for tail observations; the pooled 2AFC
+  p-value is 4.57e-17 (was reported as 7.5e-13). Per-subject p-values were unaffected.

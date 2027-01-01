@@ -21,12 +21,18 @@ from math import comb
 
 
 def binom_two_sided(k, n, p=0.5):
-    """Exact two-sided binomial test (no scipy dependency)."""
+    """Exact two-sided binomial test (no scipy dependency).
+
+    Sums all pmf values that do not exceed the observed pmf. The tolerance is
+    RELATIVE, not absolute: an absolute floor (e.g. obs + 1e-12) swallows the
+    entire tail when the observed pmf itself is far below 1e-12 (as in 18/127,
+    obs ~ 9e-18), which inflates the p-value by orders of magnitude.
+    """
     if n == 0:
         return 1.0
     probs = [comb(n, i) * (p ** i) * ((1 - p) ** (n - i)) for i in range(n + 1)]
     obs = probs[k]
-    return float(sum(q for q in probs if q <= obs + 1e-12))
+    return float(sum(q for q in probs if q <= obs * (1 + 1e-12)))
 
 
 def main():
