@@ -7,7 +7,7 @@ This folder is the complete, self-contained reproducibility package of the paper
 and the loss, all 849 per-unit JSONL results, every analysis/figure script, the rendered
 figures and the generated reports.
 
-Release v1.1.1 — source: https://github.com/SPSS46/igc-score, archived at https://doi.org/10.5281/zenodo.25822218.
+Release v1.1.2 — source: https://github.com/SPSS46/igc-score, archived at https://doi.org/10.5281/zenodo.25822218.
 
 ## Layout
 
@@ -100,7 +100,7 @@ Please cite the archived release (Zenodo) and the paper:
 
 `CITATION.cff` (GitHub's "Cite this repository") and `.zenodo.json` (the Zenodo deposit
 metadata) carry the same fields; the archived release is Zenodo DOI 10.5281/zenodo.25822218
-(release `v1.1.1`).
+(release `v1.1.2`).
 
 ## Reproducing the numbers
 

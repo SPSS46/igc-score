@@ -173,7 +173,7 @@ def fig_qa():
     for r in rows:
         g[r['distortion']].append(r)
     order = ['None', 'Color distortion', 'Downsampling', 'Gaussian noise']
-    label = {'None': 'clean/variants', 'Color distortion': 'colour',
+    label = {'None': 'clean/variants', 'Color distortion': 'color',
              'Downsampling': 'downsampling', 'Gaussian noise': 'Gauss. noise'}
     colors = {'None': C_GREY, 'Color distortion': C_BLUE if False else C_BASE,
               'Downsampling': C_OURS, 'Gaussian noise': C_ORANGE}
