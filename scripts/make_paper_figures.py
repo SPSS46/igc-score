@@ -3,7 +3,7 @@
 
 Outputs (paper/figures/):
   fig_variants.png      posterior variants: paired dPSNR / dIGC
-  fig_pareto_real.png   PSNR-IGC Pareto frontier on 14 real scenes
+  fig_pareto_real.png   PSNR-IGC trade-off envelope on 14 real scenes
   fig_degradation.png   real-scene degradation ladder
   fig_qa.png            3DGS-QA cross-library scatter
   fig_qualitative.png   stereo pair + IGC heat map (base vs 25% kept)
@@ -118,7 +118,7 @@ def fig_pareto_real():
     ax.scatter(0, 0, marker='*', s=150, color=C_BASE, zorder=5, label='3DGS baseline')
     ax.set_xlabel(r'$\Delta$PSNR (dB) vs. paired 3DGS baseline')
     ax.set_ylabel('IGC reduction (%)')
-    ax.set_title('PSNR-IGC Pareto frontier on 14 real scenes')
+    ax.set_title('PSNR-IGC trade-off envelope on 14 real scenes (empirical)')
     ax.legend(loc='upper right', framealpha=0.95)
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, 'fig_pareto_real.png'))

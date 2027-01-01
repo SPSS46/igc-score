@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use IGC-Score, please cite the archived release and the accompanying paper."
 type: software
-title: "IGC-Score: Headset-Free Evaluation of Interocular Geometric Consistency for 3D Gaussian Splatting"
-version: 1.1.2
+title: "IGC-Score: Headset-Free Auditing of Virtual-Stereo Depth Consistency in 3D Gaussian Splatting"
+version: 1.2.0
 date-released: "2027-01-01"
 license: MIT
 repository-code: "https://github.com/SPSS46/igc-score"

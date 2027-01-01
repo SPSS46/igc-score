@@ -4,51 +4,73 @@
   "degraded_chosen": 18,
   "valid": 127,
   "rate": 0.14173228346456693,
-  "p_binom": 7.460148976672122e-13
+  "p_binom": 4.569610902658239e-17
  },
  "per_subject": {
-  "06": {
+  "S4": {
    "degraded_chosen": 5,
    "valid": 24,
    "rate": 0.20833333333333334,
-   "p_binom": 0.006610751152038574
+   "p_binom": 0.006610751152038574,
+   "ties": 0,
+   "bad": 0
   },
-  "09": {
+  "S5": {
    "degraded_chosen": 2,
    "valid": 24,
    "rate": 0.08333333333333333,
-   "p_binom": 3.5881996154785156e-05
+   "p_binom": 3.5881996154785156e-05,
+   "ties": 0,
+   "bad": 0
   },
-  "111": {
+  "S1": {
    "degraded_chosen": 0,
    "valid": 17,
    "rate": 0.0,
-   "p_binom": 1.52587890625e-05
+   "p_binom": 1.52587890625e-05,
+   "ties": 5,
+   "bad": 2
   },
-  "1111": {
+  "S2": {
    "degraded_chosen": 2,
    "valid": 23,
    "rate": 0.08695652173913043,
-   "p_binom": 6.604194641113281e-05
+   "p_binom": 6.604194641113281e-05,
+   "ties": 1,
+   "bad": 0
   },
-  "555": {
+  "S3": {
    "degraded_chosen": 1,
    "valid": 20,
    "rate": 0.05,
-   "p_binom": 4.00543212890625e-05
+   "p_binom": 4.00543212890625e-05,
+   "ties": 4,
+   "bad": 0
   },
-  "S49": {
+  "S6": {
    "degraded_chosen": 8,
    "valid": 19,
    "rate": 0.42105263157894735,
-   "p_binom": 0.6476058959960938
+   "p_binom": 0.6476058959960938,
+   "ties": 4,
+   "bad": 1
   }
  },
  "per_cond": {
+  "iter1000": {
+   "degraded_chosen": 3,
+   "valid": 20,
+   "rate": 0.15
+  },
   "keep10": {
    "degraded_chosen": 2,
    "valid": 35,
    "rate": 0.05714285714285714
+  },
+  "keep25": {
+   "degraded_chosen": 1,
+   "valid": 11,
+   "rate": 0.09090909090909091
   },
   "keep50": {
    "degraded_chosen": 10,
@@ -59,16 +81,176 @@
    "degraded_chosen": 2,
    "valid": 14,
    "rate": 0.14285714285714285
-  },
-  "iter1000": {
-   "degraded_chosen": 3,
-   "valid": 20,
-   "rate": 0.15
-  },
-  "keep25": {
+  }
+ },
+ "per_pair": {
+  "0": {
+   "scene": "garden",
+   "cond": "keep10",
    "degraded_chosen": 1,
-   "valid": 11,
-   "rate": 0.09090909090909091
+   "valid": 6,
+   "rate": 0.16666666666666666
+  },
+  "1": {
+   "scene": "garden",
+   "cond": "keep50",
+   "degraded_chosen": 2,
+   "valid": 6,
+   "rate": 0.3333333333333333
+  },
+  "2": {
+   "scene": "kitchen",
+   "cond": "keep10",
+   "degraded_chosen": 0,
+   "valid": 6,
+   "rate": 0.0
+  },
+  "3": {
+   "scene": "kitchen",
+   "cond": "sparse12",
+   "degraded_chosen": 1,
+   "valid": 3,
+   "rate": 0.3333333333333333
+  },
+  "4": {
+   "scene": "train",
+   "cond": "sparse12",
+   "degraded_chosen": 1,
+   "valid": 5,
+   "rate": 0.2
+  },
+  "5": {
+   "scene": "garden",
+   "cond": "keep10",
+   "degraded_chosen": 0,
+   "valid": 5,
+   "rate": 0.0
+  },
+  "6": {
+   "scene": "playroom",
+   "cond": "keep50",
+   "degraded_chosen": 0,
+   "valid": 6,
+   "rate": 0.0
+  },
+  "7": {
+   "scene": "truck",
+   "cond": "keep10",
+   "degraded_chosen": 0,
+   "valid": 6,
+   "rate": 0.0
+  },
+  "8": {
+   "scene": "counter",
+   "cond": "iter1000",
+   "degraded_chosen": 0,
+   "valid": 5,
+   "rate": 0.0
+  },
+  "9": {
+   "scene": "train",
+   "cond": "keep50",
+   "degraded_chosen": 2,
+   "valid": 6,
+   "rate": 0.3333333333333333
+  },
+  "10": {
+   "scene": "stump",
+   "cond": "keep25",
+   "degraded_chosen": 1,
+   "valid": 5,
+   "rate": 0.2
+  },
+  "11": {
+   "scene": "train",
+   "cond": "keep10",
+   "degraded_chosen": 1,
+   "valid": 6,
+   "rate": 0.16666666666666666
+  },
+  "12": {
+   "scene": "drjohnson",
+   "cond": "sparse12",
+   "degraded_chosen": 0,
+   "valid": 6,
+   "rate": 0.0
+  },
+  "13": {
+   "scene": "stump",
+   "cond": "keep50",
+   "degraded_chosen": 1,
+   "valid": 3,
+   "rate": 0.3333333333333333
+  },
+  "14": {
+   "scene": "truck",
+   "cond": "keep50",
+   "degraded_chosen": 1,
+   "valid": 5,
+   "rate": 0.2
+  },
+  "15": {
+   "scene": "garden",
+   "cond": "iter1000",
+   "degraded_chosen": 1,
+   "valid": 6,
+   "rate": 0.16666666666666666
+  },
+  "16": {
+   "scene": "train",
+   "cond": "keep50",
+   "degraded_chosen": 1,
+   "valid": 6,
+   "rate": 0.16666666666666666
+  },
+  "17": {
+   "scene": "bonsai",
+   "cond": "iter1000",
+   "degraded_chosen": 2,
+   "valid": 3,
+   "rate": 0.6666666666666666
+  },
+  "18": {
+   "scene": "garden",
+   "cond": "keep50",
+   "degraded_chosen": 2,
+   "valid": 4,
+   "rate": 0.5
+  },
+  "19": {
+   "scene": "playroom",
+   "cond": "keep50",
+   "degraded_chosen": 0,
+   "valid": 6,
+   "rate": 0.0
+  },
+  "20": {
+   "scene": "bonsai",
+   "cond": "keep10",
+   "degraded_chosen": 0,
+   "valid": 6,
+   "rate": 0.0
+  },
+  "21": {
+   "scene": "counter",
+   "cond": "keep25",
+   "degraded_chosen": 0,
+   "valid": 6,
+   "rate": 0.0
+  },
+  "22": {
+   "scene": "playroom",
+   "cond": "iter1000",
+   "degraded_chosen": 0,
+   "valid": 6,
+   "rate": 0.0
+  },
+  "23": {
+   "scene": "room",
+   "cond": "keep50",
+   "degraded_chosen": 1,
+   "valid": 5,
+   "rate": 0.2
   }
  },
  "ties": 14,
