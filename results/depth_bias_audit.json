@@ -1,0 +1,92 @@
+{
+  "H": 192,
+  "W": 320,
+  "fx": 160.0,
+  "baseline": 0.065,
+  "rows": [
+    {
+      "geom": "plane",
+      "n_gauss": 800,
+      "seed": 7,
+      "floater": 0.0,
+      "pixels_valid_gt": 21894,
+      "pixels_pred_valid": 32878,
+      "silhouette_recall": 1.0,
+      "bg_false_positive": 0.27775248885154724,
+      "all": {
+        "n": 21894,
+        "median_rel_pct": 0.08433018624782562,
+        "p95_rel_pct": 0.2889547348022461,
+        "mean_rel_pct": 0.10846416652202606
+      },
+      "interior": {
+        "n": 20622,
+        "median_rel_pct": 0.08048667013645172,
+        "p95_rel_pct": 0.2649212181568146,
+        "mean_rel_pct": 0.10122547298669815
+      },
+      "boundary": {
+        "n": 1272,
+        "median_rel_pct": 0.21805787086486816,
+        "p95_rel_pct": 0.4849654734134674,
+        "mean_rel_pct": 0.22581973671913147
+      }
+    },
+    {
+      "geom": "sphere",
+      "n_gauss": 800,
+      "seed": 7,
+      "floater": 0.0,
+      "pixels_valid_gt": 10573,
+      "pixels_pred_valid": 18828,
+      "silhouette_recall": 1.0,
+      "bg_false_positive": 0.1622859686613083,
+      "all": {
+        "n": 10573,
+        "median_rel_pct": 26.01769256591797,
+        "p95_rel_pct": 56.49052810668945,
+        "mean_rel_pct": 28.053510665893555
+      },
+      "interior": {
+        "n": 9657,
+        "median_rel_pct": 27.51467514038086,
+        "p95_rel_pct": 57.49594497680664,
+        "mean_rel_pct": 30.02273941040039
+      },
+      "boundary": {
+        "n": 916,
+        "median_rel_pct": 7.247138023376465,
+        "p95_rel_pct": 13.37009048461914,
+        "mean_rel_pct": 7.292791366577148
+      }
+    },
+    {
+      "geom": "sphere",
+      "n_gauss": 800,
+      "seed": 7,
+      "floater": 0.35,
+      "pixels_valid_gt": 10573,
+      "pixels_pred_valid": 18828,
+      "silhouette_recall": 1.0,
+      "bg_false_positive": 0.1622859686613083,
+      "all": {
+        "n": 10573,
+        "median_rel_pct": 25.791475296020508,
+        "p95_rel_pct": 53.13602066040039,
+        "mean_rel_pct": 27.290613174438477
+      },
+      "interior": {
+        "n": 9657,
+        "median_rel_pct": 27.19345474243164,
+        "p95_rel_pct": 53.933685302734375,
+        "mean_rel_pct": 29.187837600708008
+      },
+      "boundary": {
+        "n": 916,
+        "median_rel_pct": 7.246218681335449,
+        "p95_rel_pct": 13.353742599487305,
+        "mean_rel_pct": 7.288984298706055
+      }
+    }
+  ]
+}

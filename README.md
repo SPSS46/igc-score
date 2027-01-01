@@ -7,7 +7,7 @@ This folder is the complete, self-contained reproducibility package of the paper
 and the loss, all 849 per-unit JSONL results, every analysis/figure script, the rendered
 figures and the generated reports.
 
-Release v1.0.1 — source: https://github.com/SPSS46/igc-score, archived at https://doi.org/10.5281/zenodo.25822218.
+Release v1.1.0 — source: https://github.com/SPSS46/igc-score, archived at https://doi.org/10.5281/zenodo.25822218.
 
 ## Layout
 
@@ -92,7 +92,7 @@ Please cite the archived release (Zenodo) and the paper:
                   for 3D Gaussian Splatting},
   author       = {Sun, Qicheng and Zhang, Huairui and Ji, Yuetong},
   year         = {2026},
-  version      = {1.0.1},
+  version      = {1.1.0},
   howpublished = {Zenodo},
   doi          = {10.5281/zenodo.25822218}
 }
@@ -100,7 +100,7 @@ Please cite the archived release (Zenodo) and the paper:
 
 `CITATION.cff` (GitHub's "Cite this repository") and `.zenodo.json` (the Zenodo deposit
 metadata) carry the same fields; the archived release is Zenodo DOI 10.5281/zenodo.25822218
-(release `v1.0.1`).
+(release `v1.1.0`).
 
 ## Reproducing the numbers
 
@@ -152,3 +152,32 @@ by red/green alone.
 
 `igc_metrics.py`, `igc_loss.py`, `selfcheck.py` are released under the MIT License (see `LICENSE`).
 They are independent reimplementations and do not include code from the official 3DGS rasterizer.
+
+## Pinned environment (as used for all reported numbers)
+
+- Python 3.13.14; PyTorch 2.10.0+cu128 (CUDA 12.8, cuDNN 9.10.02); NVIDIA RTX 5060 Laptop GPU 8 GB (sm_120).
+- `diff_gaussian_rasterization` 0.0.0, **dr_aa anti-aliased variant**, pinned as a source snapshot
+  (`diff-gaussian-rasterization-main`, not a git checkout) — included in the release.
+- `simple-knn` 0.0.0 (upstream distribution).
+- Metric/loss: NumPy and PyTorch implementations are covered by random-input equivalence tests
+  (max abs. difference <= 1e-9); the per-unit JSONL logs are the reference outputs for every table.
+
+## v1.1.0 additions (paper supplementary Sections S4–S14)
+
+- `scripts/igc_v2_masked.py` — visibility-masked dual-protocol score (tau = 0.05 / 0.20),
+  resume-safe; evaluates cached stereo-pair directories (`IGC_OUT`, `IGC_PAIRS` env overrides).
+- `scripts/igc_v2_batch2.py` — component-weight variants (0.5/0.5, 0.3/0.7), valid-support tail,
+  half-resolution protocol with Eq. (6) recalibration.
+- `scripts/igc_v2_seed_summary.py` — seed-0 / three-seed / variant summaries of the masked score.
+- `scripts/stats_v2.py` — cluster-robust and mixed-effects inference, paired effect sizes,
+  mean/tail and depth/occlusion decomposition, 3DGS-QA group correlations, audit-case extraction.
+- `scripts/visibility_audit.py`, `scripts/depth_bias_audit.py`, `scripts/warp_ablation.py`,
+  `scripts/qa_visibility.py`, `scripts/failure_heatmaps.py` — protocol audits and the
+  failure-mode heat-map figure (paper Figure S1). Several of these default to the author's
+  local dataset paths and accept environment/argument overrides.
+- `results/` — masked summaries, batch-2 sensitivity, statistics, perfect-pair floor,
+  warp ablation, visibility/depth audits, per-model QA visibility (`qa_visibility.jsonl`).
+- `reports/upgrade_v2_report.md` — full v2 measurement report.
+
+Reproducibility details (training configuration, software environment, protocol card, symbol
+table) are in paper supplementary Sections S11–S12; a 12-item reviewer FAQ is Section S14.

@@ -1,0 +1,17 @@
+{
+ "plane": {
+  "unmasked": 0.00899,
+  "masked05": 0.004877,
+  "visible_frac05": 0.994
+ },
+ "twoplane": {
+  "unmasked": 0.00773,
+  "masked05": 0.003824,
+  "visible_frac05": 0.994
+ },
+ "sphere": {
+  "unmasked": 0.02472,
+  "masked05": 0.017214,
+  "visible_frac05": 0.898
+ }
+}
