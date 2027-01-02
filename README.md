@@ -7,14 +7,14 @@ This folder is the complete, self-contained reproducibility package of the paper
 and the loss, all 849 per-unit JSONL results, every analysis/figure script, the rendered
 figures and the generated reports.
 
-Release v1.2.0 — source: https://github.com/SPSS46/igc-score, archived at https://doi.org/10.5281/zenodo.25822218.
+Release v1.3.0 — source: https://github.com/SPSS46/igc-score, archived at https://doi.org/10.5281/zenodo.25822218.
 
 ## Layout
 
 | Path | Contents |
 |---|---|
 | `igc_metrics.py`, `igc_loss.py`, `selfcheck.py` | metric, differentiable loss, sanity check |
-| `results/jsonl/` | 849 per-unit JSONL records (16 suites; the 17th file, `real_prune_suite_excluded_horns.jsonl`, holds the excluded `horns` scene and is **not** part of the 849); `2dgs_baseline.jsonl` adds the 4-scene official-2DGS cross-representation check of paper Sec. 6.5 (Table 9, also **not** part of the 849) |
+| `results/jsonl/` | 849 per-unit JSONL records (16 suites; the 17th file, `real_prune_suite_excluded_horns.jsonl`, holds the excluded `horns` scene and is **not** part of the 849); `2dgs_baseline.jsonl` adds the 4-scene official-2DGS check of paper Sec. 6.5; post-registration files from v1.3.0: `masked_posterior_battery.jsonl` (396 masked posterior runs), `real_30k_subset.jsonl` (3 scenes), `2dgs_seeds.jsonl` (8 extra seeds), `isqoe_pairs.jsonl` (125 models scored with iSQoE 1.1), `masked_v2_30k/`, `masked_v2_2dgs/` |
 | `scripts/` | benchmark generator, evaluation, statistics, figure/table scripts |
 | `figures/` | the five paper figures (300 dpi PNG) and the graphical abstract (`graphical_abstract.png` 2656x1062, `_1x.png` 1328x531, `.pdf`) |
 | `reports/` | generated tables/reports (Markdown + JSON) |
@@ -161,6 +161,21 @@ They are independent reimplementations and do not include code from the official
 - `simple-knn` 0.0.0 (upstream distribution).
 - Metric/loss: NumPy and PyTorch implementations are covered by random-input equivalence tests
   (max abs. difference <= 1e-9); the per-unit JSONL logs are the reference outputs for every table.
+
+## v1.3.0 additions (post-registration runs)
+
+- `results/jsonl/masked_posterior_battery.jsonl` — visibility-masked protocol (tau = 0.05 / 0.20)
+  on the complete real posterior battery: 36 baseline models (11 main scenes x 3 seeds + 3 LLFF
+  scenes) x 11 variants = 396 runs, pairs rendered in memory (paper Sec. 7.4h, Supplementary S4/S16.3).
+- `results/jsonl/real_30k_subset.jsonl` and `results/jsonl/masked_v2_30k/` — 30,000-iteration
+  training budget (same capped densification) on garden / truck / room, seed 0 (Sec. 6.6, S16.1).
+- `results/jsonl/2dgs_seeds.jsonl`, `results/jsonl/masked_v2_2dgs/` — official 2DGS at seeds 1 and 2
+  on the four Sec. 6.5 scenes and masked scores of all 12 runs (Sec. 6.5, S16.2).
+- `results/jsonl/isqoe_pairs.jsonl` and `scripts/score_isqoe_pairs.py` — released iSQoE 1.1
+  checkpoint applied to the 125 cached stereo-pair sets (Sec. 6.9, S16.4); the script expects the
+  Apple `ml-isqoe` checkout and its checkpoint locally.
+- Paper version: 34-page manuscript (Sec. 5.1 post-registration paragraph, 6.5/6.6/6.9/7.4 updates),
+  17-page supplement with new Section S16 (Tables S22-S25).
 
 ## v1.1.0 additions (paper supplementary Sections S4–S14)
 
